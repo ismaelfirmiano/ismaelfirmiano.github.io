@@ -772,3 +772,20 @@ h1 b,h2 b{font-weight:700;}
 @media (min-width:1081px){.nums-grid{grid-template-columns:repeat(5,1fr);}}
 @media (max-width:1080px){.nums-grid li:first-child{grid-column:1 / -1;}}
 @media (prefers-reduced-motion:no-preference){.reel-track{animation-duration:310s;}}
+
+/* Menu transparente sobre o topo verde; fica no topo da página e não acompanha a rolagem */
+html{scroll-padding-top:24px;}
+.nav{position:absolute; left:0; right:0; top:0; background:transparent; color:#fff;}
+.nav .logo img{filter:brightness(0) invert(1);}
+.nav .nav-cta{background:var(--yellow); color:var(--green);}
+.nav .nav-cta:hover{background:#fff;}
+.nav .burger{background:transparent; color:#fff; border-radius:999px; box-shadow:inset 0 0 0 2px #fff;}
+.nav.open .burger{background:#fff; color:var(--green);}
+.nav :focus-visible{outline-color:var(--yellow);}
+.page-hero{padding-top:148px;}
+.wl{min-height:clamp(600px,100svh,1000px); padding-top:148px;}
+@media (max-width:760px){
+  .page-hero{padding-top:112px;}
+  .wl{min-height:max(560px,100svh); padding-top:112px;}
+}
+.nav .menu .btn{background:var(--yellow); color:var(--green);}

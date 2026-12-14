@@ -789,3 +789,9 @@ html{scroll-padding-top:24px;}
   .wl{min-height:max(560px,100svh); padding-top:112px;}
 }
 .nav .menu .btn{background:var(--yellow); color:var(--green);}
+
+/* Formulário de orçamento na página inicial */
+.contact-ch .form{width:100%; max-width:680px; margin:40px auto 0; text-align:left;}
+.contact-ch .bar-notes{text-align:center; justify-content:center;}
+.contact-ch .bar-notes{display:block;}
+.contact-ch .bar-notes p{margin:20px auto 0;}

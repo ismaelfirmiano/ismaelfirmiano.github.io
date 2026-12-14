@@ -40,7 +40,7 @@
 </script>
 <link rel="preload" href="/assets/fonts/stack-sans-headline-300.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/stack-sans-text-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/analytics.js" defer></script>
 </head>
@@ -57,7 +57,7 @@
       <a href="/dominio">Domínio</a>
       <a href="/contato" aria-current="page">Contato</a>
     </nav>
-    <a class="btn nav-cta" href="https://wa.me/5521998908129" data-wa="Olá! Vim pelo site e quero um orçamento." target="_blank" rel="noopener">Pedir orçamento</a>
+    <a class="btn nav-cta" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
   <div class="menu" id="menu">
@@ -67,7 +67,7 @@
     <a href="/quem-somos">Quem somos</a>
     <a href="/dominio">Domínio</a>
     <a href="/contato" aria-current="page">Contato</a>
-    <a class="btn" href="https://wa.me/5521998908129" data-wa="Olá! Vim pelo site e quero um orçamento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+    <a class="btn" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
   </div>
 </header>
 
@@ -76,7 +76,7 @@
   <div class="wrap">
     <h1 data-reveal>Fale com <b>a gente</b></h1>
     <p class="lead" data-reveal>Conte o que você precisa: um site novo, a renovação do atual, e-mail profissional ou um aplicativo. Respondemos com uma proposta clara, sem compromisso.</p>
-    <div class="ctas"><a class="btn" href="https://wa.me/5521998908129" data-wa="Olá! Vim pela página de contato." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+    <div class="ctas"><a class="btn" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a></div>
   </div>
 </section>
 
@@ -92,8 +92,8 @@
       </ul>
       <p class="hours"><b>Atendimento:</b> de segunda a sexta, em horário comercial. Respondemos em até 1 dia útil.</p>
     </div>
-    <form class="form" data-reveal id="contact-form" style="--d:.1s" novalidate>
-      <h3>Ou escreva aqui</h3>
+    <form class="form" data-reveal id="contact-form" data-alvo="formulario" style="--d:.1s" novalidate>
+      <h3 id="formulario">Peça seu orçamento</h3>
       <div class="field" data-reveal><label for="c-name">Nome</label><input id="c-name" name="nome" type="text" autocomplete="name" maxlength="100" required></div>
       <div class="field" data-reveal><label for="c-email">E-mail</label><input id="c-email" name="email" type="email" autocomplete="email" maxlength="150" required></div>
       <div class="field" data-reveal><label for="c-msg">Mensagem</label><textarea id="c-msg" name="mensagem" maxlength="3000" placeholder="Conte um pouco sobre o site que você precisa" required></textarea></div>
@@ -159,6 +159,6 @@
 </footer>
 
 
-<script src="/assets/site.js?v=3" defer></script>
+<script src="/assets/site.js?v=4" defer></script>
 </body>
 </html>

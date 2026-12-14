@@ -111,14 +111,9 @@
     rev.forEach(function(el){ io.observe(el); });
   } else rev.forEach(function(el){ el.classList.add('in'); });
 
-  /* Formulário curto da página inicial: abre o WhatsApp com a mensagem pronta */
-  var wf = document.getElementById('wa-form');
-  if (wf) wf.addEventListener('submit', function(e){
-    e.preventDefault();
-    var n = document.getElementById('wa-name').value.trim(), b = document.getElementById('wa-biz').value.trim();
-    var msg = 'Olá! ' + (n ? 'Sou ' + n + '. ' : '') + (b ? 'Tenho um negócio: ' + b + '. ' : '') + 'Vim pelo site e quero um orçamento.';
-    window.open(WA + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
-  });
+  /* Pedido vindo de um botão: já chega escrito no formulário */
+  var pedido = new URLSearchParams(location.search).get('pedido'), campo = document.getElementById('c-msg');
+  if (pedido && campo && !campo.value) campo.value = pedido.slice(0, 200);
 
   /* Contact form: envio direto (FormSubmit) */
   var cf = document.getElementById('contact-form'), cBtn = document.getElementById('c-btn'), cSt = document.getElementById('c-status'), t0 = Date.now();
@@ -185,8 +180,8 @@
   function pill(st,free){ return el('span','pill '+st,{free:free||'Disponível',taken:'Já registrado',unk:'Não foi possível verificar'}[st]); }
   function want(domain){
     var a=el('a','dom-want','Quero este domínio');
-    a.href='https://wa.me/5521998908129?text='+encodeURIComponent('Olá! Quero registrar o domínio '+domain+' e fazer o meu site.');
-    a.target='_blank'; a.rel='noopener'; return a;
+    a.href='/contato?pedido='+encodeURIComponent('Quero registrar o domínio '+domain+' e fazer o meu site.')+'#formulario';
+    return a;
   }
   function row(domain,st,freeLabel,i){
     var li=el('li'); li.style.animationDelay=(i||0)*0.05+'s'; li.appendChild(el('span','n',domain));

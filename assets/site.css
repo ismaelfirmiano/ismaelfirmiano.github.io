@@ -795,3 +795,5 @@ html{scroll-padding-top:24px;}
 .contact-ch .bar-notes{text-align:center; justify-content:center;}
 .contact-ch .bar-notes{display:block;}
 .contact-ch .bar-notes p{margin:20px auto 0;}
+.form .btn{background:var(--yellow); color:var(--green);}
+.form .btn:hover{background:#fff; color:var(--green);}

@@ -122,18 +122,19 @@
   var FALLBACK = ' Se preferir, chame no <a href="https://wa.me/5521998908129" target="_blank" rel="noopener">WhatsApp</a> ou escreva para <a href="mailto:contato@firmiano.com.br">contato@firmiano.com.br</a>.';
   cf.addEventListener('submit', function(e){
     e.preventDefault();
-    var fN = document.getElementById('c-name'), fE = document.getElementById('c-email'), fM = document.getElementById('c-msg');
-    var n = fN.value.trim(), em = fE.value.trim(), m = fM.value.trim(), bad = null;
-    [fN, fE, fM].forEach(function(f){ f.removeAttribute('aria-invalid'); });
+    var fN = document.getElementById('c-name'), fE = document.getElementById('c-email'), fM = document.getElementById('c-msg'), fT = document.getElementById('c-tel');
+    var n = fN.value.trim(), em = fE.value.trim(), m = fM.value.trim(), tel = fT.value.trim(), dig = tel.replace(/\D/g, ''), bad = null;
+    [fN, fE, fT, fM].forEach(function(f){ f.removeAttribute('aria-invalid'); });
     if (!n) bad = [fN, 'Escreva o seu nome.'];
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) bad = [fE, 'Escreva um e-mail válido, como voce@empresa.com.br.'];
+    else if (tel && (dig.length < 10 || dig.length > 13)) bad = [fT, 'Escreva o telefone com DDD, ou deixe em branco.'];
     else if (m.length < 5) bad = [fM, 'Escreva a sua mensagem.'];
     if (bad) { bad[0].setAttribute('aria-invalid', 'true'); bad[0].focus(); status('err', bad[1]); return; }
     if (document.getElementById('c-site').value || Date.now() - t0 < 3000) { status('ok', 'Mensagem enviada. Respondemos em até 1 dia útil.'); cf.reset(); return; }
     cBtn.disabled = true; cBtn.textContent = 'Enviando…'; status('', '');
     fetch('https://formsubmit.co/ajax/contato@firmiano.com.br', {
       method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-      body: JSON.stringify({nome: n, email: em, mensagem: m, _subject: 'Contato pelo site: ' + n, _replyto: em, _template: 'table', _captcha: 'false'})
+      body: JSON.stringify({nome: n, email: em, telefone: tel || 'não informado', mensagem: m, _subject: 'Contato pelo site: ' + n, _replyto: em, _template: 'table', _captcha: 'false'})
     }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return {ok: r.ok, j: j}; }); })
       .then(function(res){
         if (res.ok && String(res.j.success) === 'true') { status('ok', 'Mensagem enviada. Respondemos no e-mail ' + em.replace(/[<>&"]/g, '') + ' em até 1 dia útil.'); cf.reset(); }

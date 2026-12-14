@@ -767,3 +767,8 @@ h1 b,h2 b{font-weight:700;}
 /* Cartões claros sobre faixa cinza, e grade de quatro em duas colunas */
 .f-stone .fit-card:not(.no),.f-stone .box-note{background:#fff;}
 @media (min-width:1081px){.svc-grid:has(> .svc:nth-child(4)){grid-template-columns:repeat(2,1fr);}}
+
+/* Cinco números; o deslizante ganha velocidade constante com mais imagens */
+@media (min-width:1081px){.nums-grid{grid-template-columns:repeat(5,1fr);}}
+@media (max-width:1080px){.nums-grid li:first-child{grid-column:1 / -1;}}
+@media (prefers-reduced-motion:no-preference){.reel-track{animation-duration:310s;}}

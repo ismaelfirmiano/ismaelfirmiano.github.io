@@ -69,11 +69,11 @@
         }
         for (var j = i + 1; j < pts.length; j++) {
           var q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y);
-          if (d < 135) line(p.x, p.y, q.x, q.y, 'rgba(255,255,255,' + (.28 * (1 - d / 135)) + ')', 1);
+          if (d < 135) line(p.x, p.y, q.x, q.y, 'rgba(0,0,0,' + (.45 * (1 - d / 135)) + ')', 1);
         }
         var md = Math.hypot(p.x - mx, p.y - my);
         if (md < 170) line(p.x, p.y, mx, my, 'rgba(255,255,0,' + (.75 * (1 - md / 170)) + ')', 1.2);
-        ctx.fillStyle = 'rgba(255,255,255,.8)'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill();
+        ctx.fillStyle = 'rgba(0,0,0,.55)'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill();
       }
       if (!reduce && vis) raf = requestAnimationFrame(frame);
     }

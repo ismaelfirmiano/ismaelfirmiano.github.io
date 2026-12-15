@@ -855,3 +855,10 @@ html{scroll-padding-top:24px;}
   .nav .nav-cta{display:inline-flex; align-items:center; margin-left:auto; min-height:40px; padding:8px 14px; white-space:nowrap;}
   .nav .burger{margin-left:0;}
 }
+@media(max-width:400px){
+  .nav .nav-in{gap:8px;}
+  .nav .logo img{width:104px; height:auto;}
+  .nav .nav-cta{padding:8px 11px; font-size:13px;}
+  .nav .burger{padding:0 12px;}
+}
+@media(max-width:340px){ .nav .logo img{width:86px;} .nav .nav-cta{padding:8px 9px; font-size:12px;} .nav .burger{padding:0 10px;} }

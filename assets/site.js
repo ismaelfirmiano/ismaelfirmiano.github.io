@@ -45,7 +45,7 @@
   }
 
   /* Faixas verdes: rede de pontos; perto do mouse (ou do dedo) as linhas ficam amarelas */
-  document.querySelectorAll('.wl, .page-hero, .cta').forEach(function(box){
+  document.querySelectorAll('.wl, .page-hero, .cta, .trilha').forEach(function(box){
     var net = document.createElement('canvas');
     if (!net.getContext) return;
     net.className = 'net'; net.setAttribute('aria-hidden', 'true'); box.insertBefore(net, box.firstChild);
@@ -84,6 +84,28 @@
     ['pointerleave', 'pointercancel'].forEach(function(ev){ box.addEventListener(ev, function(){ mx = my = -9999; if (reduce) redraw(); }); });
     if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ vis = es[0].isIntersecting; if (vis && !reduce) redraw(); }).observe(box);
   });
+
+  /* Trilha: a linha amarela liga os pontos conforme a página rola ou o mouse passa */
+  var trilha = document.querySelector('.nos');
+  if (trilha) {
+    var itens = trilha.querySelectorAll('li'), rolagem = 0, apontado = null;
+    var pinta = function(){
+      var p = apontado !== null ? apontado : rolagem;
+      trilha.style.setProperty('--p', p);
+      itens.forEach(function(li, i){ li.classList.toggle('on', p >= i / (itens.length - 1) - .001); });
+    };
+    var mede = function(){
+      var r = trilha.getBoundingClientRect();
+      rolagem = reduce ? 1 : Math.max(0, Math.min(1, (window.innerHeight * .95 - r.top) / (window.innerHeight * .45)));
+      pinta();
+    };
+    itens.forEach(function(li, i){
+      ['pointerenter', 'focus'].forEach(function(ev){ li.addEventListener(ev, function(){ apontado = i / (itens.length - 1); pinta(); }); });
+      ['pointerleave', 'blur'].forEach(function(ev){ li.addEventListener(ev, function(){ apontado = null; pinta(); }); });
+    });
+    window.addEventListener('scroll', mede, {passive: true}); window.addEventListener('resize', mede);
+    trilha.classList.add('viva'); mede();
+  }
 
   /* Números que contam ao aparecer */
   if ('IntersectionObserver' in window && !reduce) {

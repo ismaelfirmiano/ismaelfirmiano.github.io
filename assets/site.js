@@ -139,6 +139,32 @@
 
   /* Contact form: envio direto (FormSubmit) */
   var cf = document.getElementById('contact-form'), cBtn = document.getElementById('c-btn'), cSt = document.getElementById('c-status'), t0 = Date.now();
+
+  /* Telefone: (DD) 0000-0000 para fixo e (DD) 90000-0000 para celular */
+  var tf = document.getElementById('c-tel');
+  function digitos(v){
+    var d = v.replace(/\D/g, '');
+    if (/^\s*\+\s*55/.test(v) || (d.length > 11 && d.slice(0, 2) === '55')) d = d.slice(2);
+    return d.slice(0, d.charAt(2) === '9' ? 11 : 10);
+  }
+  function formata(d){
+    if (d.length < 3) return d ? '(' + d : '';
+    var corte = d.charAt(2) === '9' ? 7 : 6;
+    return '(' + d.slice(0, 2) + ') ' + d.slice(2, corte) + (d.length > corte ? '-' + d.slice(corte) : '');
+  }
+  if (tf) {
+    var antes = '';
+    tf.addEventListener('input', function(e){
+      var v = tf.value, pos = tf.selectionStart, n = v.slice(0, pos).replace(/\D/g, '').length, d = digitos(v);
+      /* apagar um parêntese, espaço ou traço apaga o número antes dele */
+      if (e.inputType === 'deleteContentBackward' && d === antes && n > 0) { d = d.slice(0, n - 1) + d.slice(n); n--; }
+      var novo = formata(d), i = 0;
+      for (var c = 0; i < novo.length && c < n; i++) if (/\d/.test(novo.charAt(i))) c++;
+      tf.value = novo; antes = d;
+      if (document.activeElement === tf) tf.setSelectionRange(i, i);
+    });
+    tf.form.addEventListener('reset', function(){ antes = ''; });
+  }
   if (cf) {
   function status(type, html){ cSt.className = 'form-status ' + type; cSt.innerHTML = html; }
   var FALLBACK = ' Se preferir, chame no <a href="https://wa.me/5521998908129" target="_blank" rel="noopener">WhatsApp</a> ou escreva para <a href="mailto:contato@firmiano.com.br">contato@firmiano.com.br</a>.';
@@ -149,7 +175,7 @@
     [fN, fE, fT, fM].forEach(function(f){ f.removeAttribute('aria-invalid'); });
     if (!n) bad = [fN, 'Escreva o seu nome.'];
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) bad = [fE, 'Escreva um e-mail válido, como voce@empresa.com.br.'];
-    else if (tel && (dig.length < 10 || dig.length > 13)) bad = [fT, 'Escreva o telefone com DDD, ou deixe em branco.'];
+    else if (tel && dig.length !== (dig.charAt(2) === '9' ? 11 : 10)) bad = [fT, 'Escreva o telefone com DDD, ou deixe em branco.'];
     else if (m.length < 5) bad = [fM, 'Escreva a sua mensagem.'];
     if (bad) { bad[0].setAttribute('aria-invalid', 'true'); bad[0].focus(); status('err', bad[1]); return; }
     if (document.getElementById('c-site').value || Date.now() - t0 < 3000) { status('ok', 'Mensagem enviada. Respondemos em até 1 dia útil.'); cf.reset(); return; }

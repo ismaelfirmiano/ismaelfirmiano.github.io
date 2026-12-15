@@ -81,14 +81,14 @@
     var css = document.createElement('style');
     css.textContent =
       '#fm-cookie{position:fixed;left:16px;bottom:16px;z-index:2147483000;max-width:400px;' +
-      'background:#072A20;color:#EFEFEA;border-radius:0;box-shadow:0 12px 40px rgba(7,42,32,.3);' +
+      'background:#0B3D2E;color:#FFFFFF;border-radius:0;box-shadow:0 12px 40px rgba(11,61,46,.3);' +
       'padding:18px 20px;font:14px/1.5 "Stack Sans Text",system-ui,-apple-system,"Segoe UI",sans-serif}' +
       '#fm-cookie p{margin:0 0 14px}#fm-cookie a{color:inherit;text-underline-offset:3px}' +
       '#fm-cookie .fm-row{display:flex;gap:8px;flex-wrap:wrap}' +
       '#fm-cookie button{font:inherit;font-weight:500;cursor:pointer;border-radius:0;padding:10px 18px;border:0;min-height:44px}' +
-      '#fm-cookie .fm-yes{background:#27805F;color:#fff}#fm-cookie .fm-yes:hover{background:#2E9470}' +
-      '#fm-cookie .fm-no{background:rgba(239,239,234,.12);color:#EFEFEA}#fm-cookie .fm-no:hover{background:rgba(239,239,234,.2)}' +
-      '#fm-cookie button:focus-visible{outline:3px solid #A9D9C2;outline-offset:3px}' +
+      '#fm-cookie .fm-yes{background:#FFFF00;color:#0B3D2E}#fm-cookie .fm-yes:hover{background:#FFFFFF}' +
+      '#fm-cookie .fm-no{background:transparent;color:#FFFFFF;box-shadow:inset 0 0 0 1px #FFFFFF}#fm-cookie .fm-no:hover{background:#FFFFFF;color:#0B3D2E}' +
+      '#fm-cookie button:focus-visible{outline:3px solid #FFFF00;outline-offset:3px}' +
       '@media (max-width:480px){#fm-cookie{right:16px;max-width:none}}';
     document.head.appendChild(css);
 

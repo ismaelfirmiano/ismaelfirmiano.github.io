@@ -40,7 +40,7 @@
 </script>
 <link rel="preload" href="/assets/fonts/stack-sans-headline-300.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/stack-sans-text-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=10">
+<link rel="stylesheet" href="/assets/site.css?v=11">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/analytics.js" defer></script>
 </head>
@@ -76,10 +76,15 @@
   <div class="wrap">
     <h1 data-reveal>O seu <b>.com.br</b> está livre?</h1>
     <p class="lead" data-reveal>Digite o nome do negócio e veja na hora se o .com.br está disponível. Se não estiver, sugerimos alternativas.</p>
+  </div>
+</section>
+
+<section class="sec dom-sec" aria-label="Consulta de domínio">
+  <div class="wrap">
     <form class="dom-bar" id="dom-form" autocomplete="off" novalidate data-reveal style="--d:.1s">
       <span class="pre" aria-hidden="true">https://</span>
       <label for="dom-input" class="sr-only">Nome da sua empresa</label>
-      <input id="dom-input" type="text" autofocus autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="padaria pão quente">
+      <input id="dom-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="padaria pão quente">
       <span class="suf" aria-hidden="true">.com.br</span>
       <button type="submit" class="btn" id="dom-btn">Consultar</button>
     </form>

@@ -842,3 +842,16 @@ html{scroll-padding-top:24px;}
   .nos .no{grid-row:span 2;}
   .nos h3{margin:0;}
 }
+
+/* Topo só com título e subtítulo; consulta de domínio logo abaixo */
+.dom-sec{background:#F2F6F4; padding:clamp(56px,7vw,104px) 0;}
+.dom-sec .wrap{display:flex; flex-direction:column; align-items:center;}
+.dom-sec .dom-bar,.dom-sec .dom-out{width:100%; max-width:900px; margin-top:0;}
+.dom-sec .dom-out{margin-top:32px;}
+.dom-sec .dom-note{margin:20px auto 0; text-align:center; color:var(--muted); font-size:var(--step-small);}
+.dom-sec .dom-bar .btn{background:var(--green); color:var(--yellow); border-radius:999px;}
+.wl-foot p{margin-left:auto; margin-right:auto;}
+@media(max-width:760px){
+  .nav .nav-cta{display:inline-flex; align-items:center; margin-left:auto; min-height:40px; padding:8px 14px; white-space:nowrap;}
+  .nav .burger{margin-left:0;}
+}

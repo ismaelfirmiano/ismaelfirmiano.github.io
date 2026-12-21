@@ -891,3 +891,47 @@ html{scroll-padding-top:24px;}
 @media(max-width:340px){ .nav .nav-cta{padding:0 9px; font-size:12px;} }
 @media(prefers-reduced-motion:reduce){ .btn:not([disabled]):hover,.send:hover,.nav .nav-cta:hover,.nav .menu .btn:hover,.nav .burger:hover{transform:none;} }
 @media(max-width:1080px){ .dom-cta .wrap > .btn{grid-column:1 / -1; justify-self:center; margin-left:auto; margin-right:auto;} }
+
+/* ===== Portfólio: cartões iguais, um botão por projeto, sem rótulos ===== */
+.pf-feat{display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(24px,3vw,48px);}
+.pf-grid2{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(40px,4vw,64px) clamp(20px,2.4vw,36px);}
+.pf-sub{margin-top:var(--gap);}
+.pf-card{display:flex; flex-direction:column; align-items:flex-start; gap:10px; text-decoration:none; color:var(--green);}
+.pf-card h3{font-family:var(--display); font-weight:700; font-size:var(--step-lead); line-height:1.2; margin-top:12px;}
+.pf-card p{font-size:var(--step-body); line-height:1.4; margin:0;}
+.pf-card .btn{margin-top:14px;}
+.pf-card:hover .btn{background:#FFFF00; color:#0B3D2E; transform:translateY(-3px); box-shadow:0 10px 22px rgba(0,0,0,.25);}
+.pf-img{position:relative; display:block; width:100%; border-radius:var(--r); overflow:hidden; border:1px solid rgba(11,61,46,.18); background:#FFFFFF;}
+.pf-img > img{display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; transition:transform 1.1s var(--ease);}
+.pf-card:hover .pf-img > img{transform:scale(1.04);}
+.pf-cel{position:absolute; right:14px; bottom:0; width:24%; padding:5px 5px 0; background:#0B3D2E; border-radius:12px 12px 0 0; transform:translateY(102%); transition:transform .6s var(--ease);}
+.pf-cel img{display:block; width:100%; aspect-ratio:9/14; object-fit:cover; object-position:top; border-radius:8px 8px 0 0;}
+.pf-card:hover .pf-cel,.pf-card:focus-visible .pf-cel{transform:translateY(18%);}
+.pf-more2{display:flex; justify-content:center; margin-top:clamp(48px,5vw,80px);}
+.js .pf-extra{display:none;}
+.js .pf-open .pf-extra{display:flex;}
+.pf-open + .pf-more2{display:none;}
+@media(hover:none){ .pf-cel{transform:translateY(18%);} }
+@media(max-width:1080px){ .pf-grid2{grid-template-columns:repeat(2,1fr);} }
+@media(max-width:760px){ .pf-feat,.pf-grid2{grid-template-columns:1fr;} .pf-card .btn{width:100%;} }
+@media(prefers-reduced-motion:reduce){ .pf-card:hover .pf-img > img,.pf-card:hover .btn{transform:none;} .pf-cel{transition:none;} }
+
+/* Botão dentro de cartões clicáveis: o mesmo botão do site, reage ao passar o mouse no cartão */
+.svc .foot{align-items:center;}
+.svc .btn{background:#FFFF00; color:#0B3D2E;}
+.svc:hover .btn{background:#FFFFFF; color:#0B3D2E;}
+.feat-card .btn{margin-top:auto;}
+.feat-card:hover .btn{background:#FFFF00; color:#0B3D2E; transform:translateY(-3px); box-shadow:0 10px 22px rgba(0,0,0,.25);}
+.fit-card .btn{margin-top:32px;}
+
+/* Abertura: o F da marca se monta e a tela verde sobe (só na primeira página da visita) */
+html.intro::before,html.intro::after{content:""; position:fixed; z-index:1000; pointer-events:none;}
+html.intro::before{inset:0; background:#0B3D2E; animation:intro-up .7s 1s cubic-bezier(.7,0,.2,1) forwards;}
+html.intro::after{left:50%; top:50%; width:96px; height:96px; margin:-48px 0 0 -48px; background:url(/firmiano-identidade/intro-f.svg) center/contain no-repeat; animation:intro-up .7s 1s cubic-bezier(.7,0,.2,1) forwards;}
+@keyframes intro-up{to{transform:translateY(-100vh); visibility:hidden;}}
+
+/* Menu: transparente no topo, verde ao rolar; some ao descer e volta ao subir */
+.nav{position:fixed; transition:transform .4s var(--ease), background .3s, box-shadow .3s;}
+.nav.solid{background:var(--green); box-shadow:0 8px 24px rgba(0,0,0,.18);}
+.nav.hide:not(.open){transform:translateY(-100%);}
+@media(prefers-reduced-motion:reduce){ .nav{transition:background .3s;} }

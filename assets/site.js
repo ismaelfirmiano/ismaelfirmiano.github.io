@@ -283,3 +283,29 @@
   var q=new URLSearchParams(location.search).get('q');
   if(q && !form.hasAttribute('action')){ input.value=q; run(q); }
 })();
+
+/* Portfólio: mostra os demais projetos ao pedir */
+(function(){
+  var b = document.getElementById('pf-more'), g = document.getElementById('pf-grid');
+  if (!b || !g) return;
+  b.addEventListener('click', function(){
+    g.classList.add('pf-open'); b.setAttribute('aria-expanded','true');
+    var first = g.querySelector('.pf-extra'); if (first) first.querySelector('.btn') && first.focus({preventScroll:true});
+  });
+})();
+
+/* Menu acompanha a rolagem: some ao descer, volta ao subir */
+(function(){
+  var nav = document.getElementById('nav'); if (!nav) return;
+  var last = window.scrollY, ticking = false;
+  function upd(){
+    var y = window.scrollY;
+    nav.classList.toggle('solid', y > 40);
+    if (y > 160 && y > last + 4) nav.classList.add('hide');
+    else if (y < last - 4 || y <= 160) nav.classList.remove('hide');
+    last = y; ticking = false;
+  }
+  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, {passive:true});
+  nav.addEventListener('focusin', function(){ nav.classList.remove('hide'); });
+  upd();
+})();

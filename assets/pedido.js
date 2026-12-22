@@ -8,9 +8,9 @@
   var VISTA = {pay1: '50% para começar a versão final.', pay2: 'Os outros 50% na entrega.'};
   var PLANS = {
     'landing-assinatura':   {nome: 'Landing page por assinatura', preco: 'R$ 119/mês', nota: 'Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 149 por mês.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: ASS},
-    'landing':              {nome: 'Landing page à vista', preco: 'R$ 690', nota: 'Valor de lançamento para pedidos até 31/01/2027. Depois, R$ 1.290.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: VISTA},
+    'landing':              {nome: 'Landing page à vista', preco: 'R$ 790', nota: 'Valor de lançamento para pedidos até 31/01/2027. Depois, R$ 1.190.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: VISTA},
     'wordpress-assinatura': {nome: 'Site WordPress por assinatura', preco: 'R$ 249/mês', nota: 'Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 299 por mês.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: ASS},
-    'wordpress':            {nome: 'Site WordPress à vista', preco: 'R$ 1.450', nota: 'Valor de lançamento para pedidos até 31/01/2027. Depois, R$ 2.490.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: VISTA}
+    'wordpress':            {nome: 'Site WordPress à vista', preco: 'R$ 1.890', nota: 'Valor de lançamento para pedidos até 31/01/2027. Depois, R$ 2.490.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: VISTA}
   };
   /* Endereços antigos dos planos com e-mails */
   var ANTIGOS = {'landing-emails': 'landing', 'wordpress-emails': 'wordpress'};

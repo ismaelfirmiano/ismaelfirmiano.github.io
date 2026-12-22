@@ -30,7 +30,7 @@
 
   /* Hero: palavra da manchete que troca */
   var word = document.querySelector('.wl-word');
-  if (word && !reduce) {
+  if (word && !reduce && !window.gsap) {  /* com GSAP, a troca letra a letra fica em home.js */
     var words = word.getAttribute('data-words').split('|'), wi = 0;
     setInterval(function(){
       word.classList.add('out');
@@ -50,6 +50,8 @@
     if (!net.getContext) return;
     net.className = 'net'; net.setAttribute('aria-hidden', 'true'); box.insertBefore(net, box.firstChild);
     var ctx = net.getContext('2d'), w = 0, h = 0, pts = [], mx = -9999, my = -9999, vis = true, raf = 0;
+    /* Na página inicial a rede se abre a partir do centro ao carregar */
+    var born = 0, grow = box.classList.contains('wl') && !reduce;
     function size(){
       var r = box.getBoundingClientRect(), d = window.devicePixelRatio || 1;
       w = r.width; h = r.height; net.width = w * d; net.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0);
@@ -60,6 +62,12 @@
     function line(x1, y1, x2, y2, color, width){ ctx.strokeStyle = color; ctx.lineWidth = width; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); }
     function frame(){
       ctx.clearRect(0, 0, w, h);
+      var k = 1, saved = grow;
+      if (grow) {
+        var t = performance.now(); born = born || t; k = Math.min(1, (t - born) / 1600); k = 1 - Math.pow(1 - k, 4);
+        if (k >= 1) grow = false;
+        ctx.save(); ctx.globalAlpha = k; ctx.translate(w / 2, h / 2); ctx.scale(.4 + .6 * k, .4 + .6 * k); ctx.translate(-w / 2, -h / 2);
+      }
       for (var i = 0; i < pts.length; i++) {
         var p = pts[i];
         if (!reduce) {
@@ -75,6 +83,7 @@
         if (md < 170) line(p.x, p.y, mx, my, 'rgba(255,255,0,' + (.75 * (1 - md / 170)) + ')', 1.2);
         ctx.fillStyle = 'rgba(0,0,0,.55)'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill();
       }
+      if (saved) ctx.restore();
       if (!reduce && vis) raf = requestAnimationFrame(frame);
     }
     function redraw(){ cancelAnimationFrame(raf); frame(); }

@@ -46,6 +46,7 @@
 <link rel="preload" href="/assets/fonts/stack-sans-headline-300.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/stack-sans-text-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=14">
+<link rel="stylesheet" href="/assets/home.css?v=1">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/analytics.js?v=3" defer></script>
 </head>
@@ -90,22 +91,22 @@
 
 <section class="work feat" id="portfolio" aria-labelledby="work-h">
   <div class="wrap">
-    <div class="feat-head" data-reveal>
+    <div class="feat-head">
       <h2 id="work-h">Projetos na <b>universidade federal</b></h2>
     </div>
     <div class="feat-grid">
-      <a class="feat-card" data-reveal href="https://agir.uff.br" target="_blank" rel="noopener" style="--d:0s">
+      <a class="feat-card" href="https://agir.uff.br" target="_blank" rel="noopener">
         <div class="feat-shot"><img src="/img/portfolio/agir-modelo-a.webp" alt="Página inicial do site da Agência de Inovação da Universidade Federal Fluminense" width="1200" height="750" loading="lazy"></div>
         <h3>Agência de Inovação da Universidade Federal Fluminense</h3>
         <span class="feat-link">Visitar agir.uff.br <span class="arrow" aria-hidden="true">→</span></span>
       </a>
-      <a class="feat-card" data-reveal href="https://etco.uff.br" target="_blank" rel="noopener" style="--d:.08s">
+      <a class="feat-card" href="https://etco.uff.br" target="_blank" rel="noopener">
         <div class="feat-shot"><img src="/img/portfolio/etco-inicio.webp" alt="Página inicial do site do Escritório de Transferência do Conhecimento da Universidade Federal Fluminense" width="1200" height="750" loading="lazy"></div>
         <h3>Escritório de Transferência do Conhecimento da Universidade Federal Fluminense</h3>
         <span class="feat-link">Visitar etco.uff.br <span class="arrow" aria-hidden="true">→</span></span>
       </a>
     </div>
-    <div class="feat-more" data-reveal>
+    <div class="feat-more">
       <a class="btn" href="/portfolio/">Ver todo o portfólio</a>
     </div>
   </div>
@@ -145,8 +146,8 @@
     </div>
   </div>
   <div class="wrap">
-    <h2 id="contact-h" data-reveal>Vamos <b>conversar?</b></h2>
-    <form class="form" data-reveal id="contact-form" novalidate>
+    <h2 id="contact-h">Vamos <b>conversar?</b></h2>
+    <form class="form" id="contact-form" novalidate>
             <div class="field"><label for="c-name">Nome</label><input id="c-name" name="nome" type="text" autocomplete="name" maxlength="100" required></div>
       <div class="field"><label for="c-email">E-mail</label><input id="c-email" name="email" type="email" autocomplete="email" maxlength="150" required></div>
       <div class="field"><label for="c-tel">Telefone com DDD (opcional)</label><input id="c-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(21) 90000-0000"></div>
@@ -205,6 +206,9 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=8" defer></script>
+<script src="/assets/vendor/gsap.min.js?v=3.13.0" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js?v=3.13.0" defer></script>
+<script src="/assets/site.js?v=9" defer></script>
+<script src="/assets/home.js?v=1" defer></script>
 </body>
 </html>

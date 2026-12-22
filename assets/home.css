@@ -1,0 +1,33 @@
+/* Página inicial: estados usados pelas animações de home.js (só existem quando o GSAP carregou) */
+
+/* Menu fixo: transparente sobre o topo, verde ao rolar; some ao descer e volta ao subir */
+.gs .nav{position:fixed; transition:transform .35s var(--ease), background-color .35s var(--ease);}
+.gs .nav.solid{background:var(--green);}
+.gs .nav.hide{transform:translateY(-100%);}
+.gs .nav.open{background:var(--green-ink); transform:none;}
+@media (prefers-reduced-motion:reduce){.gs .nav.hide{transform:none;}}
+
+/* Máscara das palavras que sobem nos títulos */
+.mk{display:inline-block; overflow:hidden; vertical-align:top; padding-bottom:.1em; margin-bottom:-.1em;}
+.mk-in{display:inline-block; will-change:transform;}
+
+/* Palavra que troca letra a letra */
+.wl-word.split{white-space:nowrap; overflow:hidden; vertical-align:top; padding-bottom:.08em; margin-bottom:-.08em;}
+.wl-word .ch{display:inline-block;}
+
+/* Linhas da lista que se desenham da esquerda */
+.rules .lista ul{border-top-color:transparent; position:relative;}
+.rules .lista ul::before{content:""; position:absolute; left:0; right:0; top:-1px; height:1px; background:rgba(11,61,46,.2); transform-origin:left; transform:scaleX(var(--top,1));}
+.rules .lista li{--rule:0; position:relative;}
+.rules .lista li a{border-bottom-color:transparent;}
+.rules .lista li::after{content:""; position:absolute; left:0; right:0; bottom:0; height:1px; background:rgba(11,61,46,.2); transform-origin:left; transform:scaleX(var(--rule));}
+.rules .lista a > span:first-child{display:inline-block;}
+
+/* Etapas: o ponto aceso cresce de leve */
+@media (prefers-reduced-motion:no-preference){
+  .nos.viva .no{transform:scale(.78); transition:background .3s, border-color .3s, box-shadow .45s, transform .45s cubic-bezier(.34,1.56,.64,1);}
+  .nos.viva li.on .no{transform:scale(1);}
+}
+
+/* Faixa de sites: o GSAP assume o movimento */
+.reel-track.gs-drift{animation:none !important;}

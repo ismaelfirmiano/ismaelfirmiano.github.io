@@ -45,37 +45,13 @@
   mm.add('(prefers-reduced-motion: no-preference)', function(){
 
     /* Abertura: o menu desce depois da manchete */
-    gsap.from(nav.querySelector('.nav-in'), {yPercent: -60, autoAlpha: 0, duration: 1.1, ease: EASE, delay: .55, clearProps: 'all'});
-
-    /* Palavra amarela da manchete: as letras saem para cima e as novas chegam de baixo; a largura acompanha */
-    var word = document.querySelector('.wl-word');
-    if (word) {
-      var list = word.getAttribute('data-words').split('|'), wi = 0;
-      word.classList.add('split');
-      function letters(text){
-        word.textContent = '';
-        return text.split('').map(function(ch){ var s = document.createElement('span'); s.className = 'ch'; s.textContent = ch; word.appendChild(s); return s; });
-      }
-      var cur = letters(list[0]);
-      gsap.delayedCall(2.8, function swap(){
-        if (document.hidden) { gsap.delayedCall(1, swap); return; }
-        var from = word.offsetWidth;
-        wi = (wi + 1) % list.length;
-        gsap.to(cur, {yPercent: -100, autoAlpha: 0, duration: .35, ease: 'power2.in', stagger: .018, onComplete: function(){
-          cur = letters(list[wi]);
-          var to = word.offsetWidth;
-          gsap.fromTo(word, {width: from}, {width: to, duration: .7, ease: EASE, clearProps: 'width'});
-          gsap.from(cur, {yPercent: 100, autoAlpha: 0, duration: .7, ease: EASE, stagger: .025});
-          gsap.delayedCall(2.6, swap);
-        }});
-      });
-    }
+    gsap.from(nav.querySelector('.nav-in'), {yPercent: -60, autoAlpha: 0, duration: 1.1, ease: EASE, delay: .15, clearProps: 'all'});
 
     /* Ao rolar, a manchete sobe um pouco mais devagar que a página e perde força */
     gsap.to('.wl-main', {yPercent: -14, autoAlpha: .2, ease: 'none', scrollTrigger: {trigger: '#hero', start: 'top top', end: 'bottom top', scrub: .5}});
 
     /* Títulos das seções: palavra por palavra */
-    document.querySelectorAll('#portfolio h2, #trilha-h, #serv-h, #contact-h').forEach(function(h){
+    document.querySelectorAll('#portfolio h2, #nums-h, #trilha-h, #serv-h, #faq-h, #contact-h').forEach(function(h){
       var w = words(h);
       gsap.from(w, {yPercent: 110, duration: 1.1, ease: EASE, stagger: .06, scrollTrigger: {trigger: h, start: 'top 85%', once: true}});
     });
@@ -87,17 +63,31 @@
         .from(card.querySelector('.feat-shot img'), {scale: 1.18, duration: 1.4, ease: EASE, clearProps: 'transform'}, 0)
         .from(card.querySelectorAll('h3, .feat-link'), {y: 24, autoAlpha: 0, duration: .7, ease: EASE, stagger: .08}, .35);
     });
-    gsap.from('.feat-more .btn', {y: 24, autoAlpha: 0, duration: .7, ease: EASE, scrollTrigger: {trigger: '.feat-more', start: 'top 90%', once: true}});
+    gsap.from('#portfolio .feat-more .btn', {y: 24, autoAlpha: 0, duration: .7, ease: EASE, scrollTrigger: {trigger: '#portfolio .feat-more', start: 'top 90%', once: true}});
 
     /* Etapas: textos sobem na ordem da linha */
     gsap.from('.nos li h3, .nos li p', {y: 18, autoAlpha: 0, duration: .7, ease: EASE, stagger: .06, scrollTrigger: {trigger: '.nos', start: 'top 80%', once: true}});
 
-    /* O que fazemos: cada linha se desenha da esquerda e o nome sobe */
-    ScrollTrigger.batch('.lista li', {start: 'top 92%', once: true, onEnter: function(els){
-      gsap.to(els, {'--rule': 1, duration: 1.1, ease: EASE, stagger: .07});
-      gsap.from(els.map(function(li){ return li.querySelector('a > span:first-child'); }), {yPercent: 60, autoAlpha: 0, duration: .7, ease: EASE, stagger: .07});
+    /* Números: contam até o valor quando a seção aparece */
+    gsap.utils.toArray('#numeros [data-count]').forEach(function(el){
+      var to = +el.getAttribute('data-count'), from = +(el.getAttribute('data-from') || 0), o = {v: from};
+      el.textContent = from;
+      gsap.to(o, {v: to, duration: 1.8, ease: 'power3.out', snap: {v: 1}, scrollTrigger: {trigger: '#numeros', start: 'top 80%', once: true},
+        onUpdate: function(){ el.textContent = Math.round(o.v); }});
+    });
+    gsap.from('#numeros li > span', {y: 16, autoAlpha: 0, duration: .7, ease: EASE, stagger: .08, scrollTrigger: {trigger: '#numeros', start: 'top 80%', once: true}});
+
+    /* O que fazemos: os cartões sobem em sequência */
+    ScrollTrigger.batch('.home-svc .svc', {start: 'top 90%', once: true, onEnter: function(els){
+      els.forEach(function(el){ el.classList.add('nt'); });
+      gsap.from(els, {y: 32, autoAlpha: 0, duration: .7, ease: EASE, stagger: .07, clearProps: 'transform,opacity,visibility', onComplete: function(){ els.forEach(function(el){ el.classList.remove('nt'); }); }});
     }});
-    root.classList.add('rules');
+    gsap.from('.home-svc .feat-more .btn', {y: 24, autoAlpha: 0, duration: .7, ease: EASE, scrollTrigger: {trigger: '.home-svc .feat-more', start: 'top 92%', once: true}});
+
+    /* Perguntas: cada uma sobe ao entrar */
+    ScrollTrigger.batch('#faq .qa', {start: 'top 92%', once: true, onEnter: function(els){
+      gsap.from(els, {y: 20, autoAlpha: 0, duration: .7, ease: EASE, stagger: .06, clearProps: 'transform,opacity,visibility'});
+    }});
 
     /* Contato: campos entram em sequência */
     gsap.from('#contact-form > .field, #contact-form > .btn', {y: 20, autoAlpha: 0, duration: .7, ease: EASE, stagger: .06, scrollTrigger: {trigger: '#contact-form', start: 'top 85%', once: true}});
@@ -121,7 +111,7 @@
       reel.addEventListener('pointerleave', function(){ hover = false; gsap.to(boost, {v: 1, duration: .7, ease: 'power2.in', overwrite: true, onUpdate: function(){ drift.timeScale(boost.v); }}); });
     }
 
-    return function(){ root.classList.remove('rules'); if (track) track.classList.remove('gs-drift'); };
+    return function(){ if (track) track.classList.remove('gs-drift'); };
   });
 
   /* Fontes e imagens mudam a altura das seções: recalcula as posições depois que carregam */

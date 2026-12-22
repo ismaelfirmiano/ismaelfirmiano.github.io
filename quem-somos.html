@@ -53,18 +53,18 @@
   ]
 }
 </script>
+<script src="/assets/analytics.js?v=3" defer></script>
 <link rel="preload" href="/assets/fonts/stack-sans-headline-300.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/stack-sans-text-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=14">
-<script>document.documentElement.classList.add('js')</script>
-<script src="/assets/analytics.js?v=3" defer></script>
+<link rel="stylesheet" href="/assets/firmiano.css?v=1">
+<script>(function(d){d.classList.add('js');try{if(!sessionStorage.getItem('fi')){sessionStorage.setItem('fi','1');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro')}}catch(e){}})(document.documentElement)</script>
 </head>
 <body id="top">
 
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="/" aria-label="Firmiano, ir para o início"><img src="/firmiano-identidade/firmiano-wordmark-verde.svg" alt="Firmiano" width="127" height="32"></a>
+    <a class="logo" href="/" aria-label="Firmiano, ir para o início"><img src="/firmiano-identidade/firmiano-wordmark-verde.svg" alt="Firmiano" width="132" height="33"></a>
     <nav class="nav-links" aria-label="Principal">
       <a href="/servicos/">Serviços</a>
       <a href="/portfolio/">Portfólio</a>
@@ -72,102 +72,114 @@
       <a href="/dominio">Domínio</a>
       <a href="/contato">Contato</a>
     </nav>
-    <a class="btn nav-cta" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
+    <a class="btn" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
   <div class="menu" id="menu">
-    <a href="/">Início</a>
-    <a href="/servicos/">Serviços</a>
-    <a href="/portfolio/">Portfólio</a>
-    <a href="/quem-somos" aria-current="page">Quem somos</a>
-    <a href="/dominio">Domínio</a>
-    <a href="/contato">Contato</a>
-    <a class="btn" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
+      <a href="/">Início</a>
+      <a href="/servicos/">Serviços</a>
+      <a href="/portfolio/">Portfólio</a>
+      <a href="/quem-somos" aria-current="page">Quem somos</a>
+      <a href="/dominio">Domínio</a>
+      <a href="/contato">Contato</a>
+      <a class="btn" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
   </div>
 </header>
 
 <main id="conteudo">
-<section class="page-hero" id="hero">
+<section class="hero page-hero" id="hero">
   <div class="wrap">
-    <h1 data-reveal>Sobre a <b>Firmiano</b></h1>
-    <p class="lead" data-reveal>Criamos, hospedamos e damos suporte a sites para empresas e instituições de todo o Brasil, da primeira conversa ao suporte depois da publicação.</p>
+    <h1>Sobre a <b>Firmiano</b></h1>
+    <p class="lead">Criamos, hospedamos e damos suporte a sites para empresas e instituições de todo o Brasil, da primeira conversa ao suporte depois da publicação.</p>
+    
   </div>
 </section>
 
-<section class="sec f-paper">
+<section class="s">
   <div class="wrap">
-    <div class="sec-head" data-reveal><h2>Quem cuida do <b>seu site</b></h2></div>
     <div class="bio">
-      <picture data-reveal><img src="/img/ismael.webp" alt="Ismael Firmiano, fundador da Firmiano" width="533" height="533" loading="lazy"></picture>
-      <div data-reveal style="--d:.08s">
+      <span class="pf-img"><img src="/img/ismael.webp" alt="Ismael Firmiano, fundador da Firmiano" width="533" height="533" loading="lazy"></span>
+      <div class="bio-t">
+        <h2>Quem cuida do <b>seu site</b></h2>
         <p class="hello">Oi, eu sou o Ismael.</p>
-        <p class="lead">Fundei a Firmiano e cuido pessoalmente de cada projeto: a primeira conversa, o design, a programação e o suporte depois que o site vai ao ar.</p>
-        <div class="prose"><p>Sou formado em Ciência da Computação pela Universidade Federal Fluminense e faço sites desde 2019. A Firmiano é enxuta de propósito: você fala direto com quem faz, sem atendente no meio e sem o seu projeto passar de mão em mão.</p></div>
+        <div class="prose">
+          <p>Fundei a Firmiano e cuido pessoalmente de cada projeto: a primeira conversa, o design, a programação e o suporte depois que o site vai ao ar.</p>
+          <p>Sou formado em Ciência da Computação pela Universidade Federal Fluminense e faço sites desde 2019. A Firmiano é enxuta de propósito: você fala direto com quem faz, sem atendente no meio e sem o seu projeto passar de mão em mão.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec f-green">
-  <div class="wrap split">
-    <h2 data-reveal>Onde tudo <b>começou</b></h2>
-    <div class="prose" data-reveal style="--d:.08s"><p>A história começa em 2019, no Espírito Santo, com a criação do site de uma empresa que precisava de presença na internet: o <a href="https://extinbras.com.br" target="_blank" rel="noopener">extinbras.com.br</a>.</p> <p>Ver aquele site no ar, trabalhando pela empresa, mostrou a diferença que uma boa presença na internet faz para um negócio.</p></div>
-  </div>
-</section>
-
-<section class="sec f-paper">
-  <div class="wrap split">
-    <h2 data-reveal>Experiência <b>na prática</b></h2>
-    <div class="prose" data-reveal style="--d:.08s"><p>Desde então vieram projetos para clínicas, estúdios, lojas e instituições. Entre eles estão os sites da <strong>Agência de Inovação da Universidade Federal Fluminense</strong> e do <strong>Escritório de Transferência do Conhecimento da Universidade Federal Fluminense</strong>, desenvolvidos e mantidos com plugins sob medida.</p> <p>Um site bonito não basta: ele precisa ser fácil de usar. Por isso cada página é pensada para que o visitante encontre o que procura sem esforço e se sinta confiante em entrar em contato.</p></div>
-  </div>
-</section>
-
-<section class="sec f-mint">
-  <div class="wrap split">
-    <h2 data-reveal>Por que a <b>Firmiano</b></h2>
-    <div class="prose" data-reveal style="--d:.08s"><p>A Firmiano existe para transformar uma ideia, um negócio ou uma instituição em um site que representa bem quem eles são.</p> <p>Por ser uma empresa pequena, cada site recebe atenção de verdade. Entendemos o seu projeto, construímos o site e ficamos por perto depois que ele vai ao ar, com hospedagem e suporte contínuos.</p></div>
-  </div>
-</section>
-
-<section class="sec f-stone">
+<section class="s">
   <div class="wrap">
-    <div class="sec-head" data-reveal><h2>O que você pode <b>esperar</b></h2></div>
-    <div class="cards four">
-      <article class="card" data-reveal style="--d:0.00s"><h3>Feito para o seu negócio</h3><p>Um site pensado para você, não um modelo genérico com o seu logo.</p></article>
-      <article class="card" data-reveal style="--d:0.06s"><h3>Navegação simples</h3><p>Pensada para quem visita encontrar o que procura sem esforço.</p></article>
-      <article class="card" data-reveal style="--d:0.12s"><h3>Atendimento direto</h3><p>Com alguém que conhece o seu projeto por dentro.</p></article>
-      <article class="card" data-reveal style="--d:0.18s"><h3>Suporte depois da entrega</h3><p>Porque o site não termina quando é publicado.</p></article>
+    <div class="split">
+      <div class="head"><h2>Onde tudo <b>começou</b></h2></div>
+      <div class="prose">
+        <p>A história começa em 2019, no Espírito Santo, com a criação do site de uma empresa que precisava de presença na internet: o <a href="https://extinbras.com.br" target="_blank" rel="noopener">extinbras.com.br</a>.</p>
+        <p>Ver aquele site no ar, trabalhando pela empresa, mostrou a diferença que uma boa presença na internet faz para um negócio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s g">
+  <div class="wrap">
+    <div class="split">
+      <div class="head"><h2>Experiência na <b>prática</b></h2></div>
+      <div class="prose">
+        <p>Desde então vieram projetos para clínicas, estúdios, lojas e instituições. Entre eles estão os sites da Agência de Inovação e do Escritório de Transferência do Conhecimento da Universidade Federal Fluminense, desenvolvidos e mantidos com plugins sob medida.</p>
+        <p>Um site bonito não basta: ele precisa ser fácil de usar. Por isso cada página é pensada para que o visitante encontre o que procura sem esforço e se sinta confiante em entrar em contato.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap">
+    <div class="split">
+      <div class="head"><h2>Por que a <b>Firmiano</b></h2></div>
+      <div class="prose">
+        <p>A Firmiano existe para que uma ideia, um negócio ou uma instituição tenha um site que representa bem quem eles são.</p>
+        <p>Por ser uma empresa pequena, cada site recebe atenção de verdade. Entendemos o seu projeto, construímos o site e ficamos por perto depois que ele vai ao ar, com hospedagem e suporte contínuos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap">
+    <div class="head"><h2>O que você pode <b>esperar</b></h2></div>
+    <div class="blocks">
+      <div class="blk"><h3>Feito para o seu negócio</h3><p>Um site pensado para você, não um modelo genérico com o seu logo.</p></div>
+      <div class="blk"><h3>Navegação simples</h3><p>Pensada para quem visita encontrar o que procura sem esforço.</p></div>
+      <div class="blk"><h3>Atendimento direto</h3><p>Com alguém que conhece o seu projeto por dentro.</p></div>
+      <div class="blk"><h3>Suporte depois da entrega</h3><p>Porque o site não termina quando é publicado.</p></div>
     </div>
   </div>
 </section>
 
 <section class="cta">
   <div class="wrap">
-    <h2 data-reveal>Vamos <b>conversar?</b></h2>
-    <p data-reveal style="--d:.1s">Se você quer colocar sua empresa ou instituição na internet, ou renovar um site que ficou para trás, fale com a gente. Vamos gostar de ouvir a sua ideia e mostrar como ela pode ficar.</p>
-    <a class="btn" href="/contato?pedido=Vi%20a%20p%C3%A1gina%20Quem%20somos%20e%20quero%20conversar%20sobre%20um%20site.#formulario">
-      Fale com a gente</a>
+    <h2>Vamos <b>conversar?</b></h2>
+    <p>Se você quer colocar sua empresa ou instituição na internet, ou renovar um site que ficou para trás, fale com a gente. Vamos gostar de ouvir a sua ideia e mostrar como ela pode ficar.</p>
+    <a class="btn" href="/contato?pedido=Vi%20a%20p%C3%A1gina%20Quem%20somos%20e%20quero%20conversar%20sobre%20um%20site.#formulario">Fale com a gente</a>
   </div>
 </section>
 </main>
 
-<footer class="site-foot">
-  <div class="reel" aria-hidden="true">
-    <div class="reel-track">
-      <img src="/img/portfolio/fonoalice.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/fisioequilibrio-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/agir-modelo-a.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/studiohope.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/fonoalice-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/malavazi.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/cristianeguimaraes-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/axis.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/mirelladacal-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/fisioequilibrio.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/etco-inicio.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/studiohope-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/glasiele.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/fernandaprado-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/animalultrapet-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/cristianeguimaraes.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/malavazi-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/mirelladacal.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/axis-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/fernandaprado.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/glasiele-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/animalultrapet.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/christianegamajorge.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/renatamasuda-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/sabrinabezerra-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/myfeet.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/marcooliveira.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/anaangelica-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/marciopodologo-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/thaiswerneck.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/renatamasuda.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/christianegamajorge-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/myfeet-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/sabrinabezerra.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/anaangelica.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/marcooliveira-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/thaiswerneck-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/marciopodologo.webp" alt="" width="1200" height="750" loading="lazy">
-      <img src="/img/portfolio/fonoalice.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/fisioequilibrio-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/agir-modelo-a.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/studiohope.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/fonoalice-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/malavazi.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/cristianeguimaraes-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/axis.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/mirelladacal-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/fisioequilibrio.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/etco-inicio.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/studiohope-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/glasiele.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/fernandaprado-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/animalultrapet-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/cristianeguimaraes.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/malavazi-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/mirelladacal.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/axis-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/fernandaprado.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/glasiele-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/animalultrapet.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/christianegamajorge.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/renatamasuda-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/sabrinabezerra-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/myfeet.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/marcooliveira.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/anaangelica-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/marciopodologo-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/thaiswerneck.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/renatamasuda.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/christianegamajorge-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/myfeet-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/sabrinabezerra.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/anaangelica.webp" alt="" width="1200" height="750" loading="lazy"><img src="/img/portfolio/marcooliveira-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/thaiswerneck-mobile.webp" alt="" width="300" height="533" loading="lazy"><img src="/img/portfolio/marciopodologo.webp" alt="" width="1200" height="750" loading="lazy">
-    </div>
-  </div>
+<footer class="foot">
+  <div class="reel" aria-hidden="true"><div class="reel-track"><img src="/img/portfolio/fonoalice.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/fisioequilibrio-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/agir-modelo-a.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/studiohope.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/fonoalice-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/malavazi.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/cristianeguimaraes-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/axis.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/mirelladacal-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/fisioequilibrio.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/etco-inicio.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/studiohope-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/glasiele.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/fernandaprado-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/animalultrapet-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/cristianeguimaraes.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/malavazi-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/mirelladacal.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/axis-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/fernandaprado.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/glasiele-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/animalultrapet.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/christianegamajorge.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/renatamasuda-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/sabrinabezerra-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/myfeet.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/marcooliveira.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/anaangelica-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/marciopodologo-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/thaiswerneck.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/renatamasuda.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/christianegamajorge-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/myfeet-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/sabrinabezerra.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/anaangelica.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/marcooliveira-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/thaiswerneck-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/marciopodologo.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/espacocontabil.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/espacocontabil-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/fonoalice.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/fisioequilibrio-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/agir-modelo-a.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/studiohope.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/fonoalice-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/malavazi.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/cristianeguimaraes-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/axis.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/mirelladacal-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/fisioequilibrio.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/etco-inicio.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/studiohope-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/glasiele.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/fernandaprado-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/animalultrapet-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/cristianeguimaraes.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/malavazi-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/mirelladacal.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/axis-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/fernandaprado.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/glasiele-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/animalultrapet.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/christianegamajorge.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/renatamasuda-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/sabrinabezerra-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/myfeet.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/marcooliveira.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/anaangelica-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/marciopodologo-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/thaiswerneck.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/renatamasuda.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/christianegamajorge-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/myfeet-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/sabrinabezerra.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/anaangelica.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/marcooliveira-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/thaiswerneck-mobile.webp" alt="" loading="lazy" width="300" height="533"><img src="/img/portfolio/marciopodologo.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/espacocontabil.webp" alt="" loading="lazy" width="1200" height="750"><img src="/img/portfolio/espacocontabil-mobile.webp" alt="" loading="lazy" width="300" height="533"></div></div>
   <div class="wrap foot-cols">
-    <div class="foot-col foot-brand">
-      <img src="/firmiano-identidade/firmiano-wordmark-branco-transparente.svg" alt="Firmiano" width="160" height="40" loading="lazy">
-      <p>Criação, hospedagem e suporte de sites e aplicativos para empresas. Niterói/RJ, atendendo todo o Brasil.</p>
+    <div class="foot-brand">
+      <img src="/firmiano-identidade/firmiano-wordmark-branco-transparente.svg" alt="Firmiano" width="150" height="38" loading="lazy">
+      <p>Criação, hospedagem e suporte de sites e aplicativos para empresas de todo o Brasil.</p>
       <div class="foot-social">
         <a href="https://www.instagram.com/firmiano.oficial/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.linkedin.com/company/firmiano" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
-    <nav class="foot-col" aria-label="Rodapé">
+    <nav aria-label="Rodapé">
       <h2 class="foot-h">Navegação</h2>
       <ul class="foot-links">
         <li><a href="/servicos/landing-page">Landing page</a></li>
@@ -175,32 +187,34 @@
         <li><a href="/servicos/email-profissional">E-mail profissional</a></li>
         <li><a href="/servicos/aplicativos">Aplicativos</a></li>
         <li><a href="/servicos/automacao">Automação</a></li>
-        <li><a href="/servicos/plugins">Plugins e lojas online</a></li>
+        <li><a href="/servicos/plugins">Plugins e lojas</a></li>
         <li><a href="/portfolio/">Portfólio</a></li>
         <li><a href="/quem-somos">Quem somos</a></li>
         <li><a href="/dominio">Consultar domínio</a></li>
         <li><a href="/servicos/#indique">Indique e ganhe</a></li>
       </ul>
     </nav>
-    <div class="foot-col">
+    <div>
       <h2 class="foot-h">Contato</h2>
       <ul class="foot-contact">
         <li><a href="https://wa.me/5521998908129" data-wa="Olá! Vim pelo site e quero um orçamento." target="_blank" rel="noopener">WhatsApp (21) 99890-8129</a></li>
         <li><a href="mailto:contato@firmiano.com.br">contato@firmiano.com.br</a></li>
         <li>Av. Ernani do Amaral Peixoto, 450, sala 505, Centro, Niterói/RJ</li>
         <li>Segunda a sexta, em horário comercial</li>
-        <li><a href="/contato">Todas as formas de contato</a></li>
       </ul>
     </div>
   </div>
-  <div class="wrap foot-bottom">
-    <span>© 2026 Firmiano · CNPJ 69.160.565/0001-32</span>
+  <div class="foot-bottom">
+    <span>© 2026 Firmiano</span>
+    <span>CNPJ 69.160.565/0001-32</span>
     <a href="/privacidade">Política de privacidade</a>
-    <a class="foot-up" href="#top">Voltar ao topo</a>
+    <a class="up" href="#top">Voltar ao topo</a>
   </div>
 </footer>
 
-
-<script src="/assets/site.js?v=8" defer></script>
+<script src="/assets/vendor/gsap.min.js?v=3.13.0" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js?v=3.13.0" defer></script>
+<script src="/assets/site.js?v=10" defer></script>
+<script src="/assets/firmiano.js?v=1" defer></script>
 </body>
 </html>

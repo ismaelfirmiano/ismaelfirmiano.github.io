@@ -55,7 +55,7 @@
   var intro = document.documentElement.classList.contains('intro') ? 1.15 : 0.1;
   document.querySelectorAll('.hero h1').forEach(function(h){
     gsap.from(words(h), {yPercent: 110, duration: 1.1, ease: EASE, stagger: .05, delay: intro});
-    var rest = h.parentNode.querySelectorAll('.lead, .btns');
+    var rest = h.parentNode.querySelectorAll('.lead, .btns, .hero-note');
     gsap.from(rest, {y: 18, opacity: 0, duration: .7, ease: EASE, stagger: .08, delay: intro + .35});
   });
   document.querySelectorAll('.s h2, .cta h2').forEach(function(h){

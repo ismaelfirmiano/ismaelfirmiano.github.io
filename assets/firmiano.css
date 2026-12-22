@@ -349,7 +349,7 @@ html.intro::before,html.intro::after{animation:intro-up .75s .95s cubic-bezier(.
 .chips span{display:inline-flex; align-items:center; min-height:48px; padding:0 18px; border-radius:10px; border:2px solid rgba(11,61,46,.2); font-size:var(--t-s); font-weight:500; transition:border-color .2s, background-color .2s, color .2s;}
 .chips input:checked + span{border-color:var(--g); background:var(--g); color:var(--w);}
 .pick input:focus-visible + span,.chips input:focus-visible + span{outline:3px solid var(--y); outline-offset:3px;}
-.sum{position:sticky; top:110px; display:flex; flex-direction:column; gap:10px; padding:clamp(28px,3vw,40px); border-radius:var(--r); background:var(--g); color:var(--w);}
+aside.sum{position:sticky; top:110px; display:flex; flex-direction:column; gap:10px; padding:clamp(28px,3vw,40px); border-radius:var(--r); background:var(--g); color:var(--w);}
 .sum-k{font-size:var(--t-s); opacity:.75;}
 .sum-plan{font:700 var(--t-h3)/1.2 var(--head); letter-spacing:-.015em;}
 .sum-price{font:300 clamp(2.5rem,1.6rem + 2.4vw,3.5rem)/1 var(--head); letter-spacing:-.03em; color:var(--y);}
@@ -364,5 +364,5 @@ html.intro::before,html.intro::after{animation:intro-up .75s .95s cubic-bezier(.
 .done p{font-size:var(--t-l); line-height:1.5;}
 .done .done-small{font-size:var(--t-s); opacity:.85;}
 .done a{text-decoration:underline; text-underline-offset:4px;}
-@media(max-width:1080px){ .order{grid-template-columns:1fr;} .sum{position:static; order:-1;} }
+@media(max-width:1080px){ .order{grid-template-columns:1fr;} aside.sum{position:static; order:-1;} }
 @media(max-width:760px){ .pick{grid-template-columns:1fr;} }

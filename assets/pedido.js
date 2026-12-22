@@ -4,12 +4,16 @@
   var form = document.getElementById('ord-form');
   if (!form) return;
   var t0 = Date.now();
+  var ASS = {pay1: '1ª mensalidade para começar a versão final.', pay2: 'As outras mensalidades, uma por mês, com fidelidade de 12 meses.'};
+  var VISTA = {pay1: '50% para começar a versão final.', pay2: 'Os outros 50% na entrega.'};
   var PLANS = {
-    'landing':          {nome: 'Landing page', preco: 'R$ 690', depois: 'R$ 1.290', ex: 'Pronto em até 1 dia útil.', inicio: 1},
-    'landing-emails':   {nome: 'Landing page + e-mails', preco: 'R$ 990', depois: 'R$ 1.690', ex: 'Pronto em até 1 dia útil.', inicio: 1},
-    'wordpress':        {nome: 'Site WordPress', preco: 'R$ 1.450', depois: 'R$ 2.490', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2},
-    'wordpress-emails': {nome: 'Site WordPress + e-mails', preco: 'R$ 1.700', depois: 'R$ 2.890', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2}
+    'landing-assinatura':   {nome: 'Landing page por assinatura', preco: 'R$ 119 por mês', nota: 'Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 149 por mês.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: ASS},
+    'landing':              {nome: 'Landing page à vista', preco: 'R$ 690', nota: 'Valor de lançamento para pedidos até 31/01/2027. Depois, R$ 1.290.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: VISTA},
+    'wordpress-assinatura': {nome: 'Site WordPress por assinatura', preco: 'R$ 249 por mês', nota: 'Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 299 por mês.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: ASS},
+    'wordpress':            {nome: 'Site WordPress à vista', preco: 'R$ 1.450', nota: 'Valor de lançamento para pedidos até 31/01/2027. Depois, R$ 2.490.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: VISTA}
   };
+  /* Endereços antigos dos planos com e-mails */
+  var ANTIGOS = {'landing-emails': 'landing', 'wordpress-emails': 'wordpress'};
   /* Feriados nacionais de data fixa (mês-dia) */
   var FERIADOS = ['01-01', '04-21', '05-01', '09-07', '10-12', '11-02', '11-15', '11-20', '12-25'];
   var DIAS = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
@@ -29,7 +33,7 @@
   var $ = function(id){ return document.getElementById(id); };
   var daysBox = $('o-days'), st = $('o-status'), btn = $('o-btn');
 
-  function plano(){ var r = form.querySelector('input[name="plano"]:checked'); return r ? r.value : 'landing'; }
+  function plano(){ var r = form.querySelector('input[name="plano"]:checked'); return r ? r.value : 'landing-assinatura'; }
   function desenhaDias(){
     var p = PLANS[plano()], marcado = form.querySelector('input[name="dia"]:checked'), antes = marcado ? marcado.value : '';
     daysBox.innerHTML = '';
@@ -45,13 +49,16 @@
     var p = PLANS[plano()];
     $('sum-plan').textContent = p.nome;
     $('sum-price').textContent = p.preco;
-    $('sum-note').textContent = 'Valor de lançamento para pedidos até 31/01/2027. Depois, ' + p.depois + '.';
+    $('sum-note').textContent = p.nota;
+    $('sum-pay1').textContent = p.pg.pay1;
+    $('sum-pay2').textContent = p.pg.pay2;
     $('sum-ex').textContent = p.ex;
     desenhaDias();
   }
 
   var q = new URLSearchParams(location.search).get('plano');
-  var ini = form.querySelector('input[name="plano"][value="' + (PLANS[q] ? q : 'landing') + '"]');
+  if (ANTIGOS[q]) q = ANTIGOS[q];
+  var ini = form.querySelector('input[name="plano"][value="' + (PLANS[q] ? q : 'landing-assinatura') + '"]');
   ini.checked = true;
   form.querySelectorAll('input[name="plano"]').forEach(function(r){ r.addEventListener('change', resumo); });
   resumo();

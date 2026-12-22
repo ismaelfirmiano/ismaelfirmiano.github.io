@@ -47,7 +47,7 @@
 <script src="/assets/analytics.js?v=3" defer></script>
 <link rel="preload" href="/assets/fonts/stack-sans-headline-300.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/stack-sans-text-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/firmiano.css?v=4">
+<link rel="stylesheet" href="/assets/firmiano.css?v=5">
 <script>(function(d){d.classList.add('js');try{if(!sessionStorage.getItem('fi')){sessionStorage.setItem('fi','1');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro')}}catch(e){}})(document.documentElement)</script>
 </head>
 <body id="top">
@@ -61,9 +61,8 @@
       <a href="/portfolio/">Portfólio</a>
       <a href="/quem-somos">Quem somos</a>
       <a href="/dominio">Domínio</a>
-      <a href="/contato">Contato</a>
     </nav>
-    <a class="btn" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
+    <a class="btn" href="/contato">Contato</a>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
   <div class="menu" id="menu">
@@ -72,8 +71,7 @@
       <a href="/portfolio/">Portfólio</a>
       <a href="/quem-somos">Quem somos</a>
       <a href="/dominio">Domínio</a>
-      <a href="/contato">Contato</a>
-      <a class="btn" href="/contato?pedido=Quero%20um%20or%C3%A7amento.#formulario">Pedir orçamento</a>
+      <a class="btn" href="/contato">Contato</a>
   </div>
 </header>
 
@@ -111,12 +109,27 @@
   </div>
 </section>
 
-<section class="s" id="precos">
+<section class="s" id="dominio">
+  <div class="wrap">
+    <div class="head"><h2>O seu .com.br está <b>livre?</b></h2><p>Digite o nome do negócio e veja na hora se o .com.br está disponível, com sugestões de alternativas.</p></div>
+    <form class="dom-bar" id="dom-form" autocomplete="off" novalidate>
+      <span class="pre" aria-hidden="true">https://</span>
+      <label for="dom-input" class="sr-only">Nome da sua empresa</label>
+      <input id="dom-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="padaria pão quente">
+      <span class="suf" aria-hidden="true">.com.br</span>
+      <button type="submit" class="btn" id="dom-btn">Consultar</button>
+    </form>
+    <div class="dom-out" id="dom-out" aria-live="polite"></div>
+    <p class="dom-note">A consulta é feita direto do seu navegador, em serviços públicos de DNS e de registro de domínios. Não guardamos o que você digita. Saiba mais na <a href="/privacidade">Política de privacidade</a>.</p>
+  </div>
+</section>
+
+<section class="s g" id="precos">
   <div class="wrap">
     <div class="head"><h2>Preços do <b>site WordPress</b></h2><p>Primeiro você vê um exemplo do seu site, sem compromisso, e só paga se aprovar. Você escolhe: assinatura, sem nada na entrada, ou compra à vista. Valores de lançamento para projetos fechados até 31/01/2027.</p></div>
     <div class="plans">
       <div class="plan dark"><h3>Assinatura</h3><p class="price">R$ 249<small>por mês</small></p><p class="was">Para quem fechar até 31/01/2027, fixo por 12 meses. Depois, R$ 299 por mês.</p><p class="sum">Sem entrada. Site, hospedagem e suporte numa mensalidade só.</p><ul><li>Até 5 páginas, com design completo</li><li>Domínio no seu nome, com a renovação inclusa</li><li>Hospedagem, certificado SSL, backups e atualizações</li><li>Painel para você atualizar textos, imagens e postagens</li><li>1 e-mail com o seu domínio</li><li>Até 1 hora de alterações e suporte por mês</li><li>Fidelidade de 12 meses</li></ul><a class="btn" href="/pedido?plano=wordpress-assinatura">Quero este plano</a></div>
-      <div class="plan"><h3>Compra à vista</h3><p class="price">R$ 1.890</p><p class="was">A partir de 01/02/2027: R$ 2.490</p><p class="sum">O site é seu e fica numa hospedagem no seu nome.</p><ul><li>Até 5 páginas, com design completo</li><li>Domínio .com.br no seu nome, com o 1º ano incluso</li><li>Painel para você atualizar textos, imagens e postagens</li><li>Botão de WhatsApp</li><li>Instalação na hospedagem que você contratar</li><li>Alterações a R$ 50 cada</li></ul><a class="btn" href="/pedido?plano=wordpress">Quero este plano</a></div>
+      <div class="plan"><h3>Compra à vista</h3><p class="price">R$ 1.890</p><p class="was">A partir de 01/02/2027: R$ 2.490</p><p class="sum">Pagamento único do site, sem fidelidade. A hospedagem fica por sua conta.</p><ul><li>Até 5 páginas, com design completo</li><li>Domínio .com.br no seu nome, com o 1º ano incluso; depois, cerca de R$ 40 por ano</li><li>Painel para você atualizar textos, imagens e postagens</li><li>Botão de WhatsApp</li><li>Instalação numa hospedagem contratada por você, a partir de cerca de R$ 11 por mês</li><li>Alterações a R$ 50 cada</li></ul><a class="btn" href="/pedido?plano=wordpress">Quero este plano</a></div>
       <div class="plan"><h3>E-mails extras</h3><p class="price">R$ 15<small>por mês, por caixa</small></p><p class="was">Na compra à vista, configuração única de R$ 250.</p><p class="sum">Para quem precisa de mais de um e-mail.</p><ul><li>E-mails com o seu domínio</li><li>Configuração no celular e no computador</li><li>Autenticação contra spam</li><li>Suporte incluso na assinatura</li></ul><a class="btn" href="/contato?pedido=Quero%20saber%20mais%20sobre%20os%20e-mails%20no%20meu%20dom%C3%ADnio.#formulario">Saber mais</a></div>
     </div>
     <p class="ref">No mercado, um site institucional feito por freelancer experiente costuma custar de R$ 3.000 a R$ 15.000 (InfinitePay, 2026).</p>
@@ -125,12 +138,6 @@
   </div>
 </section>
 
-<section class="s g" id="dominio">
-  <div class="wrap">
-    <div class="head"><h2>O seu .com.br está <b>livre?</b></h2><p>Consulte na hora se o nome da sua empresa está disponível, com sugestões de alternativas.</p></div>
-    <div class="btns"><a class="btn" href="/dominio">Consultar domínio</a></div>
-  </div>
-</section>
 
 <section class="s">
   <div class="wrap">

@@ -95,6 +95,17 @@
     }
     if ($('o-site').value || Date.now() - t0 < 3000) { feito(); return; }
     btn.disabled = true; btn.textContent = 'Enviando…'; status('', '');
+    // Uma cópia vai para a aba Orçamentos do portal. Se falhar, o e-mail abaixo continua valendo.
+    try {
+      fetch('https://portal.firmiano.com.br/publico/orcamentos', {
+        method: 'POST', headers: {'Content-Type': 'application/json'}, keepalive: true, mode: 'cors',
+        body: JSON.stringify({
+          origem: 'site', plano: p.nome + ' (' + p.preco + ')', negocio: v('o-neg'), segmento: v('o-seg'), cidade: v('o-cid'),
+          instagram: v('o-ig'), servicos: v('o-srv'), estilo: v('o-cor'), dominio_atual: v('o-dom'), ligar_em: quando,
+          nome: v('o-nome'), whatsapp: tel, email: v('o-mail')
+        })
+      }).catch(function(){});
+    } catch (_) {}
     fetch('https://formsubmit.co/ajax/contato@firmiano.com.br', {
       method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
       body: JSON.stringify({

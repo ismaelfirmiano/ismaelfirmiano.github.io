@@ -1,0 +1,4 @@
+# slug  data e hora de publicação (horário de Brasília)
+# O site publica sozinho cada artigo na hora marcada (verificação às 8h e às 18h).
+site-para-psicologo 2026-12-24T13:00
+criacao-de-site-em-serra-es 2026-12-24T18:00

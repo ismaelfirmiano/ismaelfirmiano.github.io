@@ -1,0 +1,100 @@
+@@ site-para-psicologo
+title: Site para psicólogo: o que colocar e o que o CFP não permite
+h1: Site para <b>psicólogo</b>
+desc: O que um site de psicólogo precisa ter, o que o Código de Ética do CFP não permite na divulgação e como o paciente costuma chegar até você pela internet.
+lead: O que colocar no seu site, o que o Código de Ética não permite e como o paciente costuma decidir quem procurar.
+rel: site-ou-so-instagram, o-que-colocar-no-site-da-empresa, perfil-da-empresa-no-google
+---
+Quem procura terapia raramente digita o seu nome no Google. A pessoa digita "psicólogo perto de mim", "psicóloga para ansiedade em Vitória" ou "terapia online para adolescente". Depois abre três ou quatro resultados, lê com calma e escolhe quem passou mais segurança. O site é onde essa escolha acontece.
+
+## O que o paciente quer saber antes de chamar
+
+Antes de mandar a primeira mensagem, a pessoa costuma procurar respostas para quatro perguntas:
+
+- Com quem eu vou falar? Nome completo, CRP, formação e abordagem.
+- Você atende o que eu sinto? Os temas com que você trabalha, em linguagem simples.
+- Como funciona? Presencial ou online, duração da sessão, onde fica o consultório.
+- Como eu marco? Um botão de WhatsApp ou um formulário que não peça nada além do necessário.
+
+Se o site responde a essas quatro, ele já cumpre o principal. Uma foto sua, natural e bem iluminada, ajuda mais que qualquer imagem de cérebro ou de quebra-cabeça.
+
+## O que o Código de Ética diz sobre divulgação
+
+O Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005) tem um artigo só sobre isso, o art. 20. Ao divulgar seus serviços, por qualquer meio, o psicólogo deve:
+
+- informar o nome completo e o número do CRP;
+- citar apenas títulos e qualificações que realmente tem;
+- divulgar apenas técnicas e práticas reconhecidas pela profissão;
+- não usar o preço como forma de propaganda;
+- não fazer previsão taxativa de resultados;
+- não se promover diminuindo outros profissionais;
+- não fazer divulgação sensacionalista.
+
+Na prática, frases como "acabe com a ansiedade em 8 sessões" ou "a melhor psicóloga de Vila Velha" ficam de fora. Depoimentos de pacientes também são um ponto sensível, porque expõem quem fez terapia e soam como promessa de resultado. O mais seguro é não usar.
+
+Se você atende online, o CFP exige o cadastro na plataforma e-Psi (Resolução CFP nº 11/2018). Vale colocar no site que o atendimento online é regular.
+
+## Páginas que costumam funcionar
+
+Um site de psicólogo não precisa de muitas páginas. Uma landing page bem feita resolve a maioria dos casos:
+
+- **Início:** quem você é, para quem atende e o botão de contato.
+- **Sobre:** formação, abordagem e por que você trabalha com isso, sem currículo em lista.
+- **Temas de atendimento:** ansiedade, luto, relacionamentos, orientação de pais, o que for o seu caso.
+- **Como funciona:** primeira sessão, frequência, presencial e online.
+- **Contato:** WhatsApp, endereço com mapa e horários.
+
+Se você quer escrever textos para o público, como "como saber se é hora de fazer terapia", aí um site WordPress com área de publicações faz mais sentido. Esses textos são o que mais traz visitas do Google para psicólogos, porque respondem dúvidas reais.
+
+## Sigilo começa no formulário
+
+Um detalhe que muita gente esquece: o formulário de contato. Peça só nome e telefone. Não peça para a pessoa descrever o que sente no formulário, porque essa informação vai parar num e-mail e fica guardada. Deixe a conversa para o primeiro contato direto. E tenha uma política de privacidade simples no rodapé.
+
+## Instagram ou site?
+
+O Instagram é ótimo para quem já te segue. O site é para quem ainda não te conhece e está pesquisando. Os dois se completam: o link da bio leva para o site, e o site mostra que existe um profissional de verdade por trás do perfil. Escrevemos sobre isso em [preciso de site se já tenho Instagram](/blog/site-ou-so-instagram).
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ criacao-de-site-em-serra-es
+title: Criação de site em Serra, ES: como funciona para pequenos negócios
+h1: Criação de site em <b>Serra, ES</b>
+desc: Como funciona a criação de site para pequenos negócios e profissionais em Serra, ES, de Laranjeiras a Jacaraípe: o que considerar, prazos e como aparecer nas buscas da região.
+lead: Para negócios e profissionais de Laranjeiras, Jacaraípe, Serra Sede, Carapina e do resto do município.
+rel: perfil-da-empresa-no-google, landing-page-ou-site-wordpress, o-que-colocar-no-site-da-empresa
+---
+Serra é o município mais populoso do Espírito Santo, com mais de 500 mil habitantes no Censo 2022. Tem bairros que funcionam quase como cidades: quem mora em Jacaraípe dificilmente vai a Laranjeiras para cortar o cabelo, e quem trabalha no Civit almoça e resolve a vida por ali. Para um negócio local, isso muda a forma de aparecer na internet.
+
+## Como o cliente de Serra pesquisa
+
+Nas buscas, o morador de Serra costuma usar o bairro, e não só a cidade. "Manicure em Laranjeiras", "pet shop em Jacaraípe", "dentista em Serra Sede", "academia em Morada de Laranjeiras". Também é comum pesquisar por "Grande Vitória", porque muita gente circula entre Serra, Vitória e Vila Velha no mesmo dia.
+
+Por isso, no site de um negócio daqui, vale:
+
+- escrever o bairro no texto, não só no endereço do rodapé;
+- citar os bairros vizinhos que você atende, se faz entrega ou atendimento em casa;
+- colocar um ponto de referência que todo mundo conhece;
+- dizer se tem estacionamento, que em algumas regiões pesa na escolha.
+
+## Quem mais precisa de site
+
+Pelo que vemos nas buscas, algumas áreas em Serra têm pouca concorrência de sites próprios. Quando alguém pesquisa psicólogo, nutricionista ou esteticista na cidade, os primeiros resultados costumam ser diretórios e sites de agendamento, não o site do profissional. Isso é uma oportunidade: um site próprio, com o bairro e a especialidade bem escritos, tem espaço para aparecer.
+
+Também é o caso de:
+
+- clínicas e consultórios;
+- escritórios de advocacia e contabilidade;
+- studios de pilates e academias de bairro;
+- pet shops e banho e tosa;
+- prestadores de serviço que atendem em casa, como eletricistas e técnicos.
+
+## Landing page ou site completo?
+
+Para a maioria dos negócios de bairro, uma landing page resolve: uma página com quem você é, o que faz, onde fica e o botão de WhatsApp. Se você tem muitos serviços ou quer publicar textos para atrair visitas, vale um site WordPress. Explicamos a diferença em [landing page ou site WordPress](/blog/landing-page-ou-site-wordpress).
+
+## O site e o Google Maps
+
+Em Serra, como em qualquer cidade, o [Perfil da Empresa no Google](/blog/perfil-da-empresa-no-google) é o que aparece primeiro quando alguém pesquisa algo perto. O site completa o perfil: mostra os serviços em detalhe e dá mais segurança para quem está decidindo.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+

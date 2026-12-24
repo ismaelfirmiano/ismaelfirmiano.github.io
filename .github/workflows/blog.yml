@@ -1,0 +1,28 @@
+name: Publicar artigos agendados do blog
+on:
+  schedule:
+    - cron: '5 11 * * *'   # 8h05 de Brasília
+    - cron: '5 21 * * *'   # 18h05 de Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar páginas dos artigos já agendados
+        run: python3 _blog/gen.py .
+      - name: Enviar se mudou
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain blog sitemap.xml)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add blog sitemap.xml
+            git commit -m "Blog: publica artigo agendado"
+            git push
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+          fi

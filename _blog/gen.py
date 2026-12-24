@@ -19,7 +19,9 @@ tpl = open(os.path.join(REPO, 'servicos/landing-page.html'), encoding='utf-8').r
 head_common = tpl[tpl.index('<script src="/assets/analytics.js'):tpl.index('</head>')]
 header = tpl[tpl.index('<a class="skip"'):tpl.index('<main id="conteudo">')].replace(' aria-current="page"', '')
 footer = tpl[tpl.index('<footer class="foot">'):tpl.index('</body>')]
-footer = footer.replace('<li><a href="/portfolio/">Portfólio</a></li>', '<li><a href="/portfolio/">Portfólio</a></li>\n        <li><a href="/blog/">Blog</a></li>', 1)
+if 'href="/blog/">Blog</a></li>' not in footer:
+    footer = footer.replace('<li><a href="/portfolio/">Portfólio</a></li>', '<li><a href="/portfolio/">Portfólio</a></li>\n        <li><a href="/blog/">Blog</a></li>', 1)
+header = header.replace('<a href="/blog/">Blog</a>', '<a href="/blog/" aria-current="page">Blog</a>')
 head_common = head_common.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=1">')
 
 def parse():

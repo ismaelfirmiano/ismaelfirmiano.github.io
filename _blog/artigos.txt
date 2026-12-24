@@ -52,7 +52,7 @@ Um detalhe que muita gente esquece: o formulário de contato. Peça só nome e t
 
 ## Instagram ou site?
 
-O Instagram é ótimo para quem já te segue. O site é para quem ainda não te conhece e está pesquisando. Os dois se completam: o link da bio leva para o site, e o site mostra que existe um profissional de verdade por trás do perfil. Escrevemos sobre isso em [preciso de site se já tenho Instagram](/blog/site-ou-so-instagram).
+O Instagram é ótimo para quem já te segue. O site é para quem ainda não te conhece e está pesquisando. Os dois se completam: o link da bio leva para o site, e o site mostra que existe um profissional de verdade por trás do perfil.
 
 Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
 
@@ -90,7 +90,7 @@ Também é o caso de:
 
 ## Landing page ou site completo?
 
-Para a maioria dos negócios de bairro, uma landing page resolve: uma página com quem você é, o que faz, onde fica e o botão de WhatsApp. Se você tem muitos serviços ou quer publicar textos para atrair visitas, vale um site WordPress. Explicamos a diferença em [landing page ou site WordPress](/blog/landing-page-ou-site-wordpress).
+Para a maioria dos negócios de bairro, uma landing page resolve: uma página com quem você é, o que faz, onde fica e o botão de WhatsApp. Se você tem muitos serviços ou quer publicar textos para atrair visitas, vale um site WordPress.
 
 ## O site e o Google Maps
 

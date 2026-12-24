@@ -1,0 +1,158 @@
+@@ site-para-studio-de-pilates
+title: Site para studio de pilates: o que colocar para atrair alunos
+h1: Site para <b>studio de pilates</b>
+desc: O que o site de um studio de pilates precisa ter: modalidades, horários, aula experimental, equipe e localização, com exemplos do que funciona.
+lead: Modalidades, horários, aula experimental e localização: o que faz o aluno novo escolher o seu studio.
+rel: perfil-da-empresa-no-google, site-ou-so-instagram, o-que-colocar-no-site-da-empresa
+---
+Pilates é uma escolha de bairro. Quase ninguém atravessa a cidade três vezes por semana para fazer aula. Por isso, quem procura um studio pesquisa "pilates em Jardim Camburi", "pilates perto de mim" ou "pilates para dor nas costas em Niterói", e escolhe entre os que aparecem por perto.
+
+## As perguntas do aluno novo
+
+Antes de marcar a primeira aula, a pessoa quer saber:
+
+- Fica perto de casa ou do trabalho?
+- Tem horário no começo da manhã ou à noite?
+- É pilates de aparelho, solo ou os dois?
+- As turmas são pequenas ou individuais?
+- Quem dá aula? Fisioterapeuta, educador físico?
+- Tem aula experimental?
+
+Se o site responde isso em uma rolagem, o caminho até o WhatsApp fica curto.
+
+## Grade de horários
+
+A grade de horários é a parte mais consultada do site de um studio, e também a mais esquecida. Coloque os horários em texto, não só numa imagem, para que funcionem bem no celular e possam aparecer no Google. Se a grade muda muito, deixe só os períodos ("manhã das 6h às 11h, noite das 17h às 21h") e peça para a pessoa confirmar pelo WhatsApp.
+
+## Aula experimental
+
+Se você oferece aula experimental, ela deve ser o botão principal do site. "Agendar aula experimental" converte mais do que "Fale conosco", porque diz exatamente o que vai acontecer.
+
+## Para quem é indicado
+
+Muita gente chega ao pilates por indicação médica: dor lombar, pós-operatório, gestação, terceira idade. Uma seção explicando para quem as aulas são indicadas ajuda a pessoa a se ver ali. Só tome cuidado para não prometer cura ou resultado; descreva o que a aula trabalha e deixe a indicação clínica com o médico ou fisioterapeuta.
+
+Se o studio é de fisioterapeutas, as regras de publicidade do COFFITO e do CREFITO da sua região valem para o site também, como o número de registro do responsável.
+
+## Fotos do espaço
+
+O aluno quer ver os aparelhos, a sala, a luz, se é limpo e arejado. Fotos reais do studio, com alunos (autorizados) fazendo aula, funcionam muito melhor do que fotos de banco com modelos.
+
+## Landing page ou site completo?
+
+Para a maioria dos studios, uma landing page com modalidades, horários, equipe, endereço e botão de aula experimental resolve. Se você quer publicar textos sobre pilates para gestantes, pilates para coluna e assim por diante, para atrair visitas do Google, vale um site WordPress.
+
+## Endereço e Google Maps
+
+Mostre o endereço completo, o ponto de referência e se tem estacionamento. E mantenha o [Perfil da Empresa no Google](/blog/perfil-da-empresa-no-google) atualizado, com link para o site. Para negócio de bairro, essa dupla é o que mais traz aluno novo.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ site-para-pet-shop
+title: Site para pet shop e banho e tosa: o que colocar
+h1: Site para <b>pet shop</b>
+desc: O que o site de um pet shop, banho e tosa ou clínica veterinária precisa ter: serviços, agendamento, táxi dog, área de entrega e horários.
+lead: Serviços, agendamento, táxi dog, entrega e horários: o que o tutor procura antes de escolher onde levar o pet.
+rel: perfil-da-empresa-no-google, o-que-colocar-no-site-da-empresa, site-ou-so-instagram
+---
+O tutor de pet é fiel quando confia. Mas, na primeira vez, ele pesquisa bastante: "banho e tosa em Laranjeiras", "pet shop que busca em casa", "veterinário 24 horas em São Gonçalo". O site ajuda a ganhar essa primeira visita.
+
+## O que o tutor quer saber
+
+- **Serviços:** banho, tosa higiênica, tosa na tesoura, hidratação, corte de unha, consulta, vacina.
+- **Para quais animais:** só cães, cães e gatos, raças grandes, animais idosos.
+- **Táxi dog:** se busca e leva, em quais bairros e se tem custo.
+- **Entrega de ração:** área de entrega e como pedir.
+- **Horários:** inclusive sábado e domingo, que é quando muita gente consegue levar o pet.
+
+## Mostre o cuidado
+
+O maior medo de quem deixa o pet no banho é o animal ser maltratado ou se machucar. O site é o lugar para mostrar como vocês trabalham:
+
+- fotos reais do espaço de banho e da secagem;
+- se o animal fica em baia separada;
+- se os produtos são hipoalergênicos;
+- se o tutor pode acompanhar ou recebe foto quando o pet fica pronto.
+
+Isso tranquiliza mais do que qualquer frase de efeito.
+
+## Agendamento
+
+Para banho e tosa, o ideal é o botão de WhatsApp com mensagem pronta: "Oi, quero agendar banho para meu cachorro". Se o volume for grande, dá para ter um formulário com porte do animal, serviço e dia preferido, que chega organizado para a equipe.
+
+## Clínica veterinária
+
+Se o pet shop tem clínica, o site precisa mostrar o nome e o CRMV do médico veterinário responsável, os horários de atendimento clínico (que nem sempre são os mesmos da loja) e se há plantão. Quem pesquisa "veterinário" muitas vezes está com uma urgência, então o telefone tem que estar fácil.
+
+## Loja
+
+Vender ração e acessórios online exige uma estrutura maior, com estoque, frete e pagamento. Para a maioria dos pet shops de bairro, funciona melhor mostrar as marcas que vocês trabalham e deixar o pedido pelo WhatsApp. Se a ideia é ter loja virtual de verdade, aí o projeto é outro, com plataforma de loja.
+
+## Landing page ou site completo?
+
+Um pet shop com banho e tosa e algumas marcas de ração fica muito bem com uma landing page. Com clínica, hotel, creche e loja, vale um site WordPress com uma página para cada serviço.
+
+## Avaliações
+
+Tutor confia em outro tutor. Peça avaliação no Google para quem sai satisfeito e mantenha o [Perfil da Empresa no Google](/blog/perfil-da-empresa-no-google) com fotos e link para o site.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ site-para-nutricionista
+title: Site para nutricionista: o que colocar e o que evitar
+h1: Site para <b>nutricionista</b>
+desc: O que o site de um nutricionista precisa ter para atrair pacientes: áreas de atuação, consulta online, primeira consulta e os cuidados com antes e depois.
+lead: Áreas de atuação, consulta presencial e online, primeira consulta e o que evitar para não esbarrar no código de ética.
+rel: site-para-psicologo, site-ou-so-instagram, o-que-colocar-no-site-da-empresa
+---
+Nutrição é uma das áreas em que o paciente mais pesquisa antes de escolher. A pessoa quer alguém que entenda a situação dela: diabetes, gestação, alergia alimentar, esporte, criança que não come. A busca é específica, e o site precisa mostrar que você atende aquilo.
+
+## Deixe claro com quem você trabalha
+
+"Nutricionista" é amplo demais. O site funciona melhor quando diz com quem você trabalha de verdade:
+
+- nutrição clínica (diabetes, hipertensão, colesterol);
+- nutrição materno-infantil;
+- nutrição esportiva;
+- alergias e intolerâncias;
+- reeducação alimentar para adultos.
+
+Quem pesquisa "nutricionista para gestante em Vila Velha" e encontra um site que fala de gestantes tem muito mais chance de entrar em contato.
+
+## Como é a primeira consulta
+
+Muita gente não sabe o que esperar. Explique no site:
+
+- quanto tempo dura a consulta;
+- o que levar (exames recentes, por exemplo);
+- se tem bioimpedância ou outras avaliações;
+- como é o acompanhamento depois, com retornos e contato por mensagem.
+
+Isso diminui a insegurança de quem nunca foi a um nutricionista.
+
+## Consulta online
+
+Se você atende online, diga isso logo no início. É o que permite atender gente de outras cidades. Explique como funciona: plataforma, como o plano alimentar é enviado, como são os retornos.
+
+## O que evitar
+
+O Código de Ética e de Conduta do Nutricionista (Resolução CFN nº 599/2018) tem regras sobre publicidade. Entre elas, restringe o uso de imagens de antes e depois de pacientes e de promessas de resultado. Confira o texto atual no site do CFN ou com o seu CRN antes de publicar qualquer foto de paciente.
+
+No geral, um site que explica e orienta passa mais confiança do que um que promete.
+
+## Conteúdo que atrai pelo Google
+
+Textos que respondem dúvidas comuns trazem visitas de quem está procurando ajuda, por exemplo:
+
+- "O que comer na gestação para evitar diabetes gestacional"
+- "Alergia à proteína do leite em bebê: como fica a alimentação da mãe"
+- "Como montar a marmita da semana sem gastar muito"
+
+Para publicar assim, o melhor é um site WordPress. Se você quer só uma presença profissional organizada, uma landing page resolve.
+
+## Foto e identificação
+
+Uma foto sua, natural, no consultório. Nome completo e número do CRN. Endereço, se atende presencial. Botão de WhatsApp para agendar.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+

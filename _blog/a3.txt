@@ -1,0 +1,331 @@
+@@ criacao-de-site-em-serra-es
+title: Criação de site em Serra, ES: como funciona para pequenos negócios
+h1: Criação de site em <b>Serra, ES</b>
+desc: Como funciona a criação de site para pequenos negócios e profissionais em Serra, ES, de Laranjeiras a Jacaraípe: o que considerar, prazos e como aparecer nas buscas da região.
+lead: Para negócios e profissionais de Laranjeiras, Jacaraípe, Serra Sede, Carapina e do resto do município.
+rel: perfil-da-empresa-no-google, landing-page-ou-site-wordpress, o-que-colocar-no-site-da-empresa
+---
+Serra é o município mais populoso do Espírito Santo, com mais de 500 mil habitantes no Censo 2022. Tem bairros que funcionam quase como cidades: quem mora em Jacaraípe dificilmente vai a Laranjeiras para cortar o cabelo, e quem trabalha no Civit almoça e resolve a vida por ali. Para um negócio local, isso muda a forma de aparecer na internet.
+
+## Como o cliente de Serra pesquisa
+
+Nas buscas, o morador de Serra costuma usar o bairro, e não só a cidade. "Manicure em Laranjeiras", "pet shop em Jacaraípe", "dentista em Serra Sede", "academia em Morada de Laranjeiras". Também é comum pesquisar por "Grande Vitória", porque muita gente circula entre Serra, Vitória e Vila Velha no mesmo dia.
+
+Por isso, no site de um negócio daqui, vale:
+
+- escrever o bairro no texto, não só no endereço do rodapé;
+- citar os bairros vizinhos que você atende, se faz entrega ou atendimento em casa;
+- colocar um ponto de referência que todo mundo conhece;
+- dizer se tem estacionamento, que em algumas regiões pesa na escolha.
+
+## Quem mais precisa de site
+
+Pelo que vemos nas buscas, algumas áreas em Serra têm pouca concorrência de sites próprios. Quando alguém pesquisa psicólogo, nutricionista ou esteticista na cidade, os primeiros resultados costumam ser diretórios e sites de agendamento, não o site do profissional. Isso é uma oportunidade: um site próprio, com o bairro e a especialidade bem escritos, tem espaço para aparecer.
+
+Também é o caso de:
+
+- clínicas e consultórios;
+- escritórios de advocacia e contabilidade;
+- studios de pilates e academias de bairro;
+- pet shops e banho e tosa;
+- prestadores de serviço que atendem em casa, como eletricistas e técnicos.
+
+## Landing page ou site completo?
+
+Para a maioria dos negócios de bairro, uma landing page resolve: uma página com quem você é, o que faz, onde fica e o botão de WhatsApp. Se você tem muitos serviços ou quer publicar textos para atrair visitas, vale um site WordPress. Explicamos a diferença em [landing page ou site WordPress](/blog/landing-page-ou-site-wordpress).
+
+## O site e o Google Maps
+
+Em Serra, como em qualquer cidade, o [Perfil da Empresa no Google](/blog/perfil-da-empresa-no-google) é o que aparece primeiro quando alguém pesquisa algo perto. O site completa o perfil: mostra os serviços em detalhe e dá mais segurança para quem está decidindo.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ criacao-de-site-em-niteroi
+title: Criação de site em Niterói: como funciona para pequenos negócios
+h1: Criação de site em <b>Niterói</b>
+desc: Criação de site para pequenos negócios e profissionais em Niterói, de Icaraí à Região Oceânica: o que considerar, como o cliente da cidade pesquisa e como funciona o atendimento.
+lead: Para negócios e profissionais de Icaraí, Centro, Santa Rosa, São Francisco, Região Oceânica e do resto da cidade.
+rel: perfil-da-empresa-no-google, landing-page-ou-site-wordpress, site-para-advogado
+---
+Niterói tem uma concentração grande de consultórios, escritórios e pequenos comércios em poucos bairros. Só em Icaraí e Santa Rosa, a quantidade de psicólogos, dentistas e fisioterapeutas é enorme. Para quem atende ali, aparecer bem na internet é uma forma de ser lembrado no meio de tanta gente fazendo a mesma coisa.
+
+## Como o cliente de Niterói pesquisa
+
+O morador de Niterói costuma pesquisar pelo bairro ou pela região: "fisioterapia em Icaraí", "dentista em Itaipu", "advogado no Centro de Niterói", "pilates em Piratininga". Muita gente também atravessa a ponte todo dia, então o mesmo cliente pode procurar um serviço perto de casa ou perto do trabalho, no Rio.
+
+No site de um negócio daqui, ajuda:
+
+- deixar o bairro claro no título e no texto;
+- explicar se você atende a Região Oceânica, que fica longe do Centro;
+- dizer se tem estacionamento ou se fica perto de algum ponto conhecido, como o Campo de São Bento ou o Plaza;
+- informar se atende online, para quem mora em São Gonçalo, Maricá ou no Rio.
+
+## Concorrência
+
+Em Niterói, a concorrência na internet é maior que em cidades menores, principalmente em saúde e advocacia. Mesmo assim, boa parte dos profissionais ainda depende só do Instagram ou de diretórios. Um site próprio, com especialidade e bairro bem escritos e textos que respondem dúvidas reais, ainda tem espaço para aparecer, só que leva tempo e constância.
+
+## Landing page ou site completo?
+
+Para um consultório ou um negócio de bairro, uma landing page costuma bastar. Para clínicas com várias especialidades ou escritórios que querem publicar artigos, o melhor é um site WordPress. Explicamos a diferença em [landing page ou site WordPress](/blog/landing-page-ou-site-wordpress).
+
+## Profissões com regras de divulgação
+
+Muita gente em Niterói é da área da saúde ou do direito, e essas profissões têm regras de publicidade. Escrevemos sobre o que pode e o que não pode no [site para psicólogo](/blog/site-para-psicologo), no [site para advogado](/blog/site-para-advogado) e no [site para dentista](/blog/site-para-dentista).
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ landing-page-ou-site-wordpress
+title: Landing page ou site WordPress: qual escolher para o seu negócio
+h1: Landing page ou <b>site WordPress?</b>
+desc: A diferença entre landing page e site WordPress, com exemplos de quando cada um faz sentido para pequenos negócios e profissionais autônomos.
+lead: A diferença na prática, com exemplos de quando cada um faz sentido.
+rel: o-que-colocar-no-site-da-empresa, site-ou-so-instagram, dominio-com-br
+---
+Essa é a pergunta que mais ouvimos de quem vai fazer o primeiro site. A resposta curta: depende de quantas coisas você precisa mostrar e de quem vai mexer no site depois.
+
+## O que é cada um
+
+Uma **landing page** é um site de uma página só. A pessoa rola a tela e encontra tudo em sequência: quem você é, o que faz, fotos, endereço e o botão de contato. É direta e rápida de carregar.
+
+Um **site WordPress** tem várias páginas, menu e um painel de edição. Cada serviço pode ter a sua página, e dá para publicar textos, como este que você está lendo.
+
+## Quando a landing page é a melhor escolha
+
+- Você é profissional autônomo ou tem poucos serviços.
+- O objetivo principal é a pessoa chamar no WhatsApp.
+- Você precisa estar na internet logo.
+- Vai anunciar no Instagram ou no Google e precisa de uma página para receber esse público.
+
+Exemplos: uma psicóloga que atende presencial e online, uma manicure, um eletricista, um studio de pilates com uma unidade.
+
+## Quando o site WordPress faz mais sentido
+
+- Você tem muitos serviços e cada um merece uma explicação própria.
+- Quer publicar artigos para ser encontrado no Google.
+- Quer você mesmo trocar textos, fotos e preços com frequência.
+- Tem uma equipe e cada profissional precisa de uma página.
+
+Exemplos: uma clínica com cinco especialidades, um escritório de advocacia com várias áreas, uma contabilidade que publica conteúdo toda semana.
+
+## A diferença no Google
+
+Para aparecer em buscas específicas, ajuda ter uma página para cada assunto. Uma clínica que tem uma página sobre "implante dentário" e outra sobre "clareamento" tem mais chance de aparecer para cada uma dessas buscas do que uma landing page que lista tudo junto.
+
+Isso não quer dizer que a landing page não aparece no Google. Ela aparece, principalmente para buscas com o seu nome, sua profissão e sua cidade. Só que o alcance é menor.
+
+## Quem mexe depois
+
+Na landing page, as alterações costumam ser feitas por quem fez o site. No WordPress, você entra no painel e muda o que quiser, como num editor de texto. Se você é do tipo que quer atualizar o site toda semana, o WordPress dá mais liberdade.
+
+## Dá para começar com um e mudar depois?
+
+Dá. Muita gente começa com a landing page e, quando o negócio cresce, passa para o WordPress, aproveitando o domínio, os textos e as fotos. O domínio fica sempre no seu nome, então você não perde o endereço.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ site-ou-so-instagram
+title: Preciso de site se já tenho Instagram?
+h1: Preciso de site se já tenho <b>Instagram?</b>
+desc: Por que um negócio que já tem Instagram ainda se beneficia de um site, o que cada um faz melhor e como usar os dois juntos.
+lead: O que o Instagram faz bem, o que ele não faz e como os dois funcionam juntos.
+rel: landing-page-ou-site-wordpress, perfil-da-empresa-no-google, o-que-colocar-no-site-da-empresa
+---
+Muitos negócios pequenos funcionam só com Instagram e WhatsApp, e funcionam bem. A pergunta faz sentido. Mas existem coisas que o Instagram não faz, e é aí que o site entra.
+
+## O que o Instagram faz bem
+
+- Mostra o dia a dia, os bastidores e o resultado do trabalho.
+- Mantém quem já te segue lembrando de você.
+- Facilita indicação: um amigo marca o outro num post.
+- É gratuito e rápido de atualizar.
+
+## O que o Instagram não faz
+
+**Não aparece nas buscas do Google como um site.** Quando alguém digita "dentista em Vila Velha" ou "advogado trabalhista em Niterói", o Google mostra o Maps e sites. Posts do Instagram quase nunca aparecem para essas buscas.
+
+**Não organiza a informação.** Horário, endereço, lista de serviços, convênios aceitos: tudo isso fica espalhado em posts e destaques. A pessoa que quer uma resposta rápida desiste.
+
+**Não é seu.** A conta pode ser bloqueada, hackeada ou perder alcance de um dia para o outro. Não é raro um negócio perder anos de conteúdo por causa de uma invasão. O site e o domínio ficam no seu nome.
+
+**Passa menos seriedade em algumas áreas.** Para advogado, contador, clínica e empresa que atende outras empresas, um site com domínio próprio e e-mail profissional faz diferença na hora de fechar.
+
+## Como usar os dois juntos
+
+O melhor arranjo para a maioria dos negócios é simples:
+
+- o Instagram atrai e mantém o relacionamento;
+- o link da bio leva para o site;
+- o site organiza tudo e tem o botão de WhatsApp;
+- o [Perfil da Empresa no Google](/blog/perfil-da-empresa-no-google) leva quem pesquisa por perto até o site.
+
+Assim, quem te conhece pelo Instagram encontra tudo organizado, e quem nunca ouviu falar de você te encontra pelo Google.
+
+## E o link da bio?
+
+Muita gente usa serviços de "link na bio" com vários botões. Eles ajudam, mas não substituem um site: não aparecem no Google para a sua profissão e não mostram quem você é. Uma landing page faz o papel do link da bio e ainda funciona como site.
+
+## Por onde começar
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ o-que-colocar-no-site-da-empresa
+title: O que colocar no site da empresa: lista para conferir antes de publicar
+h1: O que colocar no <b>site da empresa</b>
+desc: Lista prática do que um site de pequeno negócio precisa ter, seção por seção, com o que costuma faltar e o que pode ficar de fora.
+lead: Uma lista para conferir seção por seção, com o que costuma faltar e o que pode ficar de fora.
+rel: landing-page-ou-site-wordpress, dominio-com-br, perfil-da-empresa-no-google
+---
+Antes de pensar em cores e fonte, vale organizar o conteúdo. Um site bonito sem as informações certas não converte. Esta é a lista que usamos quando começamos um site novo. Salve para conferir o seu.
+
+## No topo da página
+
+- Nome do negócio e o que você faz, numa frase. "Studio de pilates em Jardim Camburi" é melhor que "Bem-vindo ao nosso site".
+- Cidade ou bairro.
+- Botão de contato, de preferência WhatsApp.
+
+Quem chega deve entender em três segundos se está no lugar certo.
+
+## Serviços ou produtos
+
+- Lista do que você oferece, com uma ou duas linhas explicando cada um.
+- Para quem é cada serviço.
+- Se tem preço fixo, considere mostrar (em profissões com conselho, confira as regras antes).
+
+## Sobre você ou a empresa
+
+- Foto real sua, da equipe ou do espaço.
+- Formação, registro profissional (CRP, OAB, CRO, CRC, CRN) e há quanto tempo atua.
+- Por que o cliente deveria escolher você, com fatos e não com adjetivos.
+
+## Prova de que existe
+
+- Endereço completo e mapa.
+- CNPJ no rodapé, se tiver.
+- Avaliações do Google ou depoimentos, quando a sua profissão permitir.
+- Fotos do trabalho feito.
+
+## Contato
+
+- WhatsApp com mensagem pronta.
+- Telefone, se você atende ligação.
+- E-mail no seu domínio.
+- Horário de atendimento.
+- Links para Instagram e outras redes.
+
+## Itens técnicos
+
+- Domínio próprio. Veja [como registrar um .com.br](/blog/dominio-com-br).
+- Site que funciona bem no celular, onde está a maior parte das visitas.
+- Certificado de segurança (o cadeado no navegador).
+- Política de privacidade, principalmente se tem formulário.
+- Título e descrição de cada página escritos para o Google.
+
+## O que costuma faltar
+
+Os itens que mais costumam faltar são horário de atendimento, bairro escrito no texto, foto real do profissional e um botão de contato visível sem precisar rolar a página.
+
+## O que pode ficar de fora
+
+- "Missão, visão e valores" num negócio de uma pessoa só.
+- Banners que passam sozinhos, que quase ninguém lê.
+- Contador de visitas e previsão do tempo.
+- Textos longos sobre a história da empresa logo no início.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ dominio-com-br
+title: Como registrar um domínio .com.br no seu nome
+h1: Como registrar um domínio <b>.com.br</b>
+desc: Passo a passo para registrar um domínio .com.br no Registro.br, com CPF ou CNPJ, quanto custa por ano e como escolher um bom nome.
+lead: Quem pode registrar, quanto custa, como escolher o nome e por que o domínio deve ficar sempre no seu nome.
+rel: o-que-colocar-no-site-da-empresa, landing-page-ou-site-wordpress, site-ou-so-instagram
+---
+O domínio é o endereço do seu site, como firmiano.com.br. É uma das poucas coisas na internet que é realmente sua, e vale entender como funciona antes de contratar qualquer site.
+
+## Onde se registra
+
+Domínios .br são registrados no Registro.br, que é o órgão responsável no Brasil. Empresas de hospedagem também vendem domínios, mas o registro acontece sempre lá.
+
+## Quem pode registrar .com.br
+
+Pessoas físicas, com CPF, e empresas, com CNPJ. Não é preciso ter empresa aberta para registrar um .com.br. Um profissional autônomo pode registrar com o próprio CPF.
+
+## Quanto custa
+
+O valor anual do .com.br no Registro.br é baixo, e dá para pagar vários anos de uma vez, o que evita esquecer a renovação. Confira o valor atual no próprio Registro.br.
+
+## Passo a passo
+
+1. Pesquise se o nome está livre. A busca é gratuita no próprio Registro.br.
+2. Crie uma conta no Registro.br com seu CPF ou CNPJ.
+3. Escolha o domínio e finalize o pagamento.
+4. Configure os servidores (DNS) apontando para onde o site vai ficar. Quem faz o site costuma cuidar disso.
+
+## Como escolher um bom nome
+
+- **Curto e fácil de falar.** Você vai dizer esse endereço por telefone e escrever em cartão.
+- **Sem hífen, se possível.** "clinicasorriso.com.br" é mais fácil de lembrar do que "clinica-sorriso.com.br".
+- **Que não dependa da cidade, se você pensa em crescer.** Se a cidade faz parte da marca, tudo bem.
+- **Parecido com o nome no Instagram.** Ajuda o cliente a achar.
+
+Se o nome que você quer já tem dono, tente variações: com a profissão ("anasilvapsicologa.com.br"), com o bairro, ou com uma palavra a mais.
+
+## Por que o domínio deve ficar no seu nome
+
+## Domínio e e-mail
+
+Com o domínio, você também pode ter e-mails como contato@seunegocio.com.br. Veja como funciona em e-mail profissional.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ perfil-da-empresa-no-google
+title: Site e Perfil da Empresa no Google: como um ajuda o outro
+h1: Site e <b>Perfil da Empresa no Google</b>
+desc: Como o Perfil da Empresa no Google (Google Maps) e o site do seu negócio trabalham juntos para quem pesquisa serviços por perto, e o que manter atualizado em cada um.
+lead: O que cada um faz, o que manter atualizado e por que um negócio local precisa dos dois.
+rel: o-que-colocar-no-site-da-empresa, site-ou-so-instagram, criacao-de-site-em-serra-es
+---
+Quando alguém pesquisa "dentista perto de mim" ou "pet shop em Vila Velha", o Google costuma mostrar primeiro um mapa com alguns negócios, e só depois os sites. Esse mapa vem do Perfil da Empresa no Google, o antigo Google Meu Negócio. Para quem atende clientes por perto, os dois juntos fazem muita diferença.
+
+## O que é o Perfil da Empresa
+
+É a ficha do seu negócio no Google Maps e na busca: nome, endereço, horário, telefone, fotos, avaliações e link para o site. É gratuito. Você cria pelo próprio Google e passa por uma verificação para provar que o negócio é seu.
+
+## O que o perfil faz melhor
+
+- Aparece no mapa para quem está por perto.
+- Mostra avaliações de outros clientes.
+- Leva direto para a rota no celular.
+- Tem botão de ligar com um toque.
+
+## O que o site faz melhor
+
+- Explica cada serviço com calma.
+- Mostra quem você é, sua formação e seu espaço.
+- Responde dúvidas antes do contato.
+- Organiza informações que não cabem no perfil, como convênios, cuidados antes de um procedimento ou documentos necessários.
+
+Muita gente vê o negócio no mapa, clica em "Site" e só depois decide chamar. Se o perfil não tem site, ou o link leva para um Instagram desatualizado, uma parte dessas pessoas desiste.
+
+## Mantenha os dois iguais
+
+O Google compara as informações do perfil com as do site. Nome, endereço e telefone devem estar escritos do mesmo jeito nos dois. Horários também. Se o perfil diz que abre às 8h e o site diz 9h, o cliente fica em dúvida e o Google também.
+
+## O que manter atualizado no perfil
+
+- Horário, inclusive em feriados.
+- Fotos recentes do espaço, da fachada e do trabalho.
+- Categoria certa (por exemplo, "Psicólogo", e não só "Saúde").
+- Link para o site.
+- Respostas às avaliações, inclusive às negativas, com educação.
+
+## Avaliações
+
+Avaliação é o que mais pesa para quem não te conhece. Peça para clientes satisfeitos avaliarem. Um jeito simples é mandar o link de avaliação pelo WhatsApp depois do atendimento. Em profissões com conselho, como psicologia, veja as orientações sobre pedir depoimentos.
+
+## E quem não tem endereço físico?
+
+Profissionais que atendem em casa ou online também podem ter o perfil, configurado como área de atendimento, sem mostrar o endereço. Nesse caso, o site ganha ainda mais peso, porque é onde a pessoa entende como você trabalha.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+

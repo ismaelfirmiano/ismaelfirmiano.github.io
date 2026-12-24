@@ -1,0 +1,269 @@
+@@ site-para-psicologo
+title: Site para psicólogo: o que colocar e o que o CFP não permite
+h1: Site para <b>psicólogo</b>
+desc: O que um site de psicólogo precisa ter, o que o Código de Ética do CFP não permite na divulgação e como o paciente costuma chegar até você pela internet.
+lead: O que colocar no seu site, o que o Código de Ética não permite e como o paciente costuma decidir quem procurar.
+rel: site-ou-so-instagram, o-que-colocar-no-site-da-empresa, perfil-da-empresa-no-google
+---
+Quem procura terapia raramente digita o seu nome no Google. A pessoa digita "psicólogo perto de mim", "psicóloga para ansiedade em Vitória" ou "terapia online para adolescente". Depois abre três ou quatro resultados, lê com calma e escolhe quem passou mais segurança. O site é onde essa escolha acontece.
+
+## O que o paciente quer saber antes de chamar
+
+Antes de mandar a primeira mensagem, a pessoa costuma procurar respostas para quatro perguntas:
+
+- Com quem eu vou falar? Nome completo, CRP, formação e abordagem.
+- Você atende o que eu sinto? Os temas com que você trabalha, em linguagem simples.
+- Como funciona? Presencial ou online, duração da sessão, onde fica o consultório.
+- Como eu marco? Um botão de WhatsApp ou um formulário que não peça nada além do necessário.
+
+Se o site responde a essas quatro, ele já cumpre o principal. Uma foto sua, natural e bem iluminada, ajuda mais que qualquer imagem de cérebro ou de quebra-cabeça.
+
+## O que o Código de Ética diz sobre divulgação
+
+O Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005) tem um artigo só sobre isso, o art. 20. Ao divulgar seus serviços, por qualquer meio, o psicólogo deve:
+
+- informar o nome completo e o número do CRP;
+- citar apenas títulos e qualificações que realmente tem;
+- divulgar apenas técnicas e práticas reconhecidas pela profissão;
+- não usar o preço como forma de propaganda;
+- não fazer previsão taxativa de resultados;
+- não se promover diminuindo outros profissionais;
+- não fazer divulgação sensacionalista.
+
+Na prática, frases como "acabe com a ansiedade em 8 sessões" ou "a melhor psicóloga de Vila Velha" ficam de fora. Depoimentos de pacientes também são um ponto sensível, porque expõem quem fez terapia e soam como promessa de resultado. O mais seguro é não usar.
+
+Se você atende online, o CFP exige o cadastro na plataforma e-Psi (Resolução CFP nº 11/2018). Vale colocar no site que o atendimento online é regular.
+
+## Páginas que costumam funcionar
+
+Um site de psicólogo não precisa de muitas páginas. Uma landing page bem feita resolve a maioria dos casos:
+
+- **Início:** quem você é, para quem atende e o botão de contato.
+- **Sobre:** formação, abordagem e por que você trabalha com isso, sem currículo em lista.
+- **Temas de atendimento:** ansiedade, luto, relacionamentos, orientação de pais, o que for o seu caso.
+- **Como funciona:** primeira sessão, frequência, presencial e online.
+- **Contato:** WhatsApp, endereço com mapa e horários.
+
+Se você quer escrever textos para o público, como "como saber se é hora de fazer terapia", aí um site WordPress com área de publicações faz mais sentido. Esses textos são o que mais traz visitas do Google para psicólogos, porque respondem dúvidas reais.
+
+## Sigilo começa no formulário
+
+Um detalhe que muita gente esquece: o formulário de contato. Peça só nome e telefone. Não peça para a pessoa descrever o que sente no formulário, porque essa informação vai parar num e-mail e fica guardada. Deixe a conversa para o primeiro contato direto. E tenha uma política de privacidade simples no rodapé.
+
+## Instagram ou site?
+
+O Instagram é ótimo para quem já te segue. O site é para quem ainda não te conhece e está pesquisando. Os dois se completam: o link da bio leva para o site, e o site mostra que existe um profissional de verdade por trás do perfil. Escrevemos sobre isso em [preciso de site se já tenho Instagram](/blog/site-ou-so-instagram).
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ site-para-advogado
+title: Site para advogado: o que o Provimento 205/2021 da OAB permite
+h1: Site para <b>advogado</b>
+desc: Como montar o site de um escritório de advocacia dentro das regras do Provimento 205/2021 da OAB: o que pode, o que não pode e o que o cliente procura.
+lead: O que pode ter no site de um escritório, o que a OAB não permite e o que o cliente procura antes de ligar.
+rel: o-que-colocar-no-site-da-empresa, perfil-da-empresa-no-google, landing-page-ou-site-wordpress
+---
+Quem precisa de um advogado geralmente está com um problema urgente: uma demissão, um inventário, um acidente, uma dívida. A pessoa pesquisa no Google "advogado trabalhista em Niterói" ou "como funciona inventário extrajudicial", e quem aparece com uma explicação clara sai na frente.
+
+## O que a OAB permite
+
+Desde 2021, a publicidade na advocacia segue o Provimento nº 205/2021 do Conselho Federal da OAB. Ele deixou claro que o advogado pode ter site, perfil em rede social e produzir conteúdo jurídico, desde que a publicidade tenha caráter informativo e seja discreta.
+
+No site, isso significa que você pode:
+
+- apresentar o escritório, os advogados e as áreas de atuação;
+- publicar artigos explicando direitos, prazos e procedimentos;
+- mostrar endereço, horário e formas de contato;
+- ter botão de WhatsApp e formulário.
+
+Sempre com o nome e o número de inscrição na OAB de quem responde pelo conteúdo.
+
+## O que fica de fora
+
+O mesmo provimento lista o que não pode. Os pontos que mais aparecem em site são:
+
+- divulgar valores de honorários, descontos ou gratuidade para atrair clientes;
+- prometer resultado ("ganhe sua causa", "indenização garantida");
+- usar linguagem de venda, como "promoção" ou "última chance";
+- mostrar bens pessoais como forma de impressionar;
+- expor casos de clientes de um jeito que permita identificá-los.
+
+Se tiver dúvida sobre algum texto, a OAB mantém uma página própria com perguntas e respostas sobre marketing jurídico, e as seccionais (como a OAB-ES e a OAB-RJ) também orientam.
+
+## O que o cliente procura no site
+
+Pense em quem chega pelo Google sem te conhecer. Essa pessoa quer entender, em poucos segundos:
+
+- **Se você atende o problema dela.** Uma página ou seção para cada área: trabalhista, família, previdenciário, consumidor.
+- **Se você atende na cidade dela.** Endereço completo e, se for o caso, atendimento online para outros estados.
+- **Como é o primeiro contato.** Se a consulta é presencial ou por vídeo, quais documentos levar.
+- **Quem são os advogados.** Foto, formação e OAB de cada um.
+
+Um escritório com uma ou duas áreas resolve bem com uma landing page. Quem quer publicar artigos com frequência deve ir de site WordPress, porque cada artigo vira uma porta de entrada pelo Google.
+
+## Artigos que trazem clientes
+
+O conteúdo que mais funciona é o que responde a dúvida exata de quem está com o problema. Alguns exemplos:
+
+- "Fui demitido grávida: quais são meus direitos?"
+- "Quanto tempo demora um inventário em cartório no Espírito Santo?"
+- "Comprei um carro com defeito: o que fazer nos primeiros 90 dias?"
+
+Textos assim são permitidos pela OAB, ajudam o leitor de verdade e mostram que você domina o assunto, sem precisar se vender.
+
+## Um detalhe técnico que pesa
+
+Muitos escritórios ainda usam e-mail @gmail.com. Um e-mail no seu domínio, como contato@seuescritorio.com.br, passa mais seriedade em notificações e propostas, e custa pouco.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ site-para-dentista
+title: Site para dentista: o que colocar e as regras do CFO
+h1: Site para <b>dentista</b>
+desc: O que o site de um consultório ou clínica odontológica precisa ter e o que o Conselho Federal de Odontologia permite e proíbe na publicidade.
+lead: O que colocar no site do consultório ou da clínica e os cuidados que o Código de Ética Odontológica pede.
+rel: perfil-da-empresa-no-google, o-que-colocar-no-site-da-empresa, site-para-clinica-de-estetica
+---
+"Dentista aberto sábado", "implante dentário em Vila Velha", "clareamento em Icaraí". Esse tipo de busca é feito por quem já decidiu que vai a um dentista e só está escolhendo qual. Um site organizado, com as informações certas, faz a diferença justamente nessa hora.
+
+## O que o paciente procura
+
+Quem pesquisa dentista quer resolver logo. As perguntas mais comuns são práticas:
+
+- Atende o meu caso? Lista dos tratamentos, de limpeza a implante.
+- Fica perto? Endereço, bairro, ponto de referência e mapa.
+- Atende o meu convênio? Se você aceita planos, diga quais.
+- Tem horário quando eu posso? Dias e horários, inclusive sábado se for o caso.
+- Como marco? WhatsApp em destaque, no topo e no rodapé.
+
+Muita gente desiste de um consultório porque não achou o horário de funcionamento. Parece pouco, mas é o que mais se perde.
+
+## O que o Código de Ética pede
+
+A publicidade em odontologia segue o Código de Ética Odontológica (Resolução CFO nº 118/2012) e resoluções posteriores. Os pontos que mais afetam um site:
+
+- **Identificação:** nome do dentista e número do CRO. Em clínica, nome e CRO do responsável técnico.
+- **Preços:** o código proíbe anunciar preços, serviços gratuitos e formas de pagamento como chamariz.
+- **Promessa de resultado:** nada de "sorriso perfeito garantido".
+- **Títulos:** só especialidades registradas no CRO podem ser anunciadas como especialidade.
+
+A Resolução CFO nº 196/2019 passou a permitir fotos de antes e depois, com autorização do paciente e regras específicas sobre como mostrar. Antes de colocar esse tipo de foto no site, leia a resolução ou consulte o CRO do seu estado, porque os detalhes mudam o que é permitido.
+
+## Estrutura que funciona
+
+Para um consultório, uma landing page costuma bastar:
+
+- apresentação do dentista ou da equipe, com foto real do consultório;
+- tratamentos, cada um com duas ou três linhas explicando para que serve;
+- convênios aceitos;
+- endereço, horário e mapa;
+- botão de agendamento pelo WhatsApp.
+
+Clínicas com vários especialistas e muitos tratamentos se beneficiam de um site WordPress, com uma página por tratamento. Uma página sobre "implante dentário" tem muito mais chance de aparecer para quem pesquisa implante do que uma lista com 20 tratamentos numa linha só.
+
+## Fotos que passam confiança
+
+Banco de imagens com sorriso branco demais afasta. Funciona melhor mostrar a recepção, a sala de atendimento, a equipe de jaleco, o equipamento. O paciente quer ver onde vai sentar.
+
+## Site e Google Maps andam juntos
+
+Para consultório, o perfil no Google Maps é tão importante quanto o site. Um leva ao outro: o perfil mostra a avaliação e o caminho, e o site mostra os detalhes que não cabem ali. Explicamos isso em [como o site e o Perfil da Empresa no Google se ajudam](/blog/perfil-da-empresa-no-google).
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ site-para-clinica-de-estetica
+title: Site para clínica de estética e esteticista: o que colocar
+h1: Site para <b>clínica de estética</b>
+desc: Como montar o site de uma clínica de estética ou de uma esteticista autônoma: procedimentos, fotos, agendamento e os cuidados com promessas de resultado.
+lead: Procedimentos, fotos, agendamento e os cuidados com promessa de resultado no site de uma clínica ou de uma esteticista autônoma.
+rel: site-ou-so-instagram, site-para-dentista, o-que-colocar-no-site-da-empresa
+---
+Na estética, quase toda cliente conhece o trabalho pelo Instagram. Mas, antes de marcar um procedimento que custa caro ou mexe com o rosto, muita gente pesquisa no Google para ver se o lugar existe de verdade, onde fica e o que outras pessoas dizem. É aí que o site entra.
+
+## Para que serve o site se já existe o Instagram
+
+O Instagram mostra o dia a dia. O site organiza o que a cliente precisa para decidir:
+
+- a lista completa de procedimentos, que no feed fica espalhada;
+- quem faz cada procedimento e qual a formação;
+- endereço, estacionamento e horários;
+- cuidados antes e depois de cada procedimento;
+- um botão para agendar, sem precisar rolar 200 posts.
+
+E tem um motivo prático: o Google mostra sites nas buscas, não posts. Quem digita "limpeza de pele em Serra" ou "drenagem linfática em Niterói" encontra sites e perfis do Maps.
+
+## Uma página para cada procedimento
+
+Um erro comum é colocar todos os procedimentos numa lista só. Para quem está pesquisando, funciona melhor ter um bloco ou página para cada um, com:
+
+- o que é, em linguagem simples;
+- para quem é indicado e para quem não é;
+- quanto tempo dura a sessão e quantas sessões costumam ser feitas;
+- cuidados depois.
+
+Uma esteticista autônoma com cinco ou seis procedimentos resolve bem com uma landing page. Uma clínica com equipe e dezenas de tratamentos vai precisar de um site WordPress, com páginas separadas.
+
+## Cuidado com promessas e com o antes e depois
+
+Estética é uma área onde é fácil exagerar no texto. Frases como "elimine a celulite de vez" ou "resultado garantido" atraem cliques, mas geram cliente frustrada e, dependendo da sua formação, problema com o conselho.
+
+Se você é biomédica, fisioterapeuta, enfermeira ou dentista que atua em estética, o seu conselho tem regras próprias de publicidade, inclusive sobre fotos de antes e depois. Vale conferir antes de publicar. Se você é esteticista e cosmetóloga, profissão regulamentada pela Lei nº 13.643/2018, o bom senso vale do mesmo jeito: mostrar o trabalho sem prometer o que não depende só de você.
+
+## Fotos
+
+Fotos do seu espaço, da maca, dos produtos que você usa e de você trabalhando passam mais confiança do que imagem de banco. Se usar fotos de clientes, tenha autorização por escrito.
+
+## Agendamento
+
+Para a maioria das clínicas pequenas, o WhatsApp continua sendo o melhor caminho. O botão abre a conversa já com uma mensagem pronta, tipo "Oi, vim pelo site e quero saber sobre limpeza de pele". Assim você sabe de onde veio a cliente.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+
+@@ site-para-contador
+title: Site para escritório de contabilidade: o que colocar
+h1: Site para <b>escritório de contabilidade</b>
+desc: O que o site de um contador ou escritório de contabilidade precisa ter para ser achado por quem vai abrir empresa, virar MEI ou trocar de contador.
+lead: O que colocar no site para ser encontrado por quem vai abrir empresa, sair do MEI ou trocar de contador.
+rel: o-que-colocar-no-site-da-empresa, perfil-da-empresa-no-google, dominio-com-br
+---
+O cliente de contabilidade tem momentos bem definidos: quando vai abrir a empresa, quando estoura o limite do MEI, quando recebe uma multa ou quando está insatisfeito com o contador atual. Nesses momentos, ele pesquisa. "Contador para MEI em Vitória", "abrir empresa em Niterói", "quanto custa um contador para empresa do Simples".
+
+## O que o empresário quer ver
+
+Quem procura contador quer saber, primeiro, se o escritório atende o tipo de empresa dele. Por isso o site precisa deixar claro:
+
+- **Para quem você trabalha:** MEI, prestadores de serviço, comércio, profissionais da saúde, empresas do Simples ou do Lucro Presumido.
+- **O que está incluso:** abertura de empresa, folha de pagamento, impostos, declaração de imposto de renda, alteração contratual.
+- **Como é o atendimento:** presencial, online, por WhatsApp, com reunião mensal ou não.
+- **Onde fica:** muitos clientes ainda preferem um contador da cidade, para poder ir até o escritório.
+
+## Páginas que trazem cliente pelo Google
+
+Contabilidade é uma área em que o conteúdo funciona muito bem, porque as dúvidas se repetem todo ano. Alguns exemplos de textos que valem a pena:
+
+- "Quando o MEI precisa virar ME"
+- "Quais documentos preciso para abrir uma empresa no Espírito Santo"
+- "Prazo da declaração do imposto de renda: o que acontece se eu atrasar"
+
+Cada texto desses responde a dúvida de alguém que, logo depois, pode precisar de um contador. Para publicar com frequência, um site WordPress é o caminho. Se o escritório quer só uma presença organizada, uma landing page resolve.
+
+## Confiança
+
+Contador lida com dinheiro e documentos dos clientes. O site precisa transmitir organização:
+
+- número do CRC do contador responsável;
+- CNPJ do escritório no rodapé;
+- endereço completo;
+- e-mail no próprio domínio, e não um @gmail.com;
+- fotos reais da equipe e do escritório.
+
+## Área do cliente
+
+Muitos escritórios usam sistemas para trocar documentos com os clientes. O site pode ter um botão "Área do cliente" que leva direto para esse sistema. É um detalhe que mostra estrutura e evita que o cliente fique procurando o link.
+
+## Formulário de orçamento
+
+Um formulário curto, com tipo de empresa, faturamento aproximado e cidade, ajuda você a responder rápido e com uma proposta certa. Não peça CPF nem documentos no formulário; deixe isso para depois do primeiro contato.
+
+Se quiser ver como isso fica na prática, dê uma olhada no [site da Firmiano](/). E se ficou alguma dúvida, [fale com a gente](/contato), que a gente ajuda.
+

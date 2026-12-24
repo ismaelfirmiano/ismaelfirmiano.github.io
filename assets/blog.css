@@ -24,3 +24,6 @@
 .post-card:hover{transform:translateY(-3px);}
 .post-card:hover h3{text-decoration-color:currentColor;}
 @media(prefers-reduced-motion:reduce){.post-card{transition:none;}.post-card:hover{transform:none;}}
+.post-list.home{display:flex; flex-wrap:wrap; justify-content:center;}
+.post-list.home > li{flex:0 1 380px;}
+.post-more{margin-top:clamp(36px,4vw,52px);}

@@ -18,10 +18,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -n "$(git status --porcelain blog sitemap.xml)" ]; then
+          if [ -n "$(git status --porcelain blog sitemap.xml index.html)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add blog sitemap.xml
+            git add blog sitemap.xml index.html
             git commit -m "Blog: publica artigo agendado"
             git push
             gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

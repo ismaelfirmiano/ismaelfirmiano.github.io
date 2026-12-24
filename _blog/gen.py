@@ -22,7 +22,7 @@ footer = tpl[tpl.index('<footer class="foot">'):tpl.index('</body>')]
 if 'href="/blog/">Blog</a></li>' not in footer:
     footer = footer.replace('<li><a href="/portfolio/">Portfólio</a></li>', '<li><a href="/portfolio/">Portfólio</a></li>\n        <li><a href="/blog/">Blog</a></li>', 1)
 header = header.replace('<a href="/blog/">Blog</a>', '<a href="/blog/" aria-current="page">Blog</a>')
-head_common = head_common.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=1">')
+head_common = head_common.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=2">')
 
 def parse():
     arts = []
@@ -199,6 +199,31 @@ open(os.path.join(OUT, 'blog', 'index.html'), 'w', encoding='utf-8').write(
     page('Blog: sites para pequenos negócios e profissionais | Firmiano',
          'Publicações da Firmiano sobre sites para pequenos negócios e profissionais: o que colocar, regras de divulgação de cada profissão e dúvidas sobre o primeiro site.',
          url, ld, main))
+
+# página inicial: últimas publicações (entre os marcadores)
+def card(a):
+    return f'''<li><a class="post-card" href="/blog/{a['slug']}"><h3>{html.escape(a['title'])}</h3><p>{html.escape(a['lead'])}</p><p class="post-meta">{data_br(a['date'])}</p></a></li>'''
+ini = ''
+if arts:
+    ini = f'''
+<section class="s" id="publicacoes">
+  <div class="wrap">
+    <div class="head"><h2>Últimas <b>publicações</b></h2></div>
+    <ul class="post-list home">{''.join(card(a) for a in arts[:3])}</ul>
+    <div class="btns post-more"><a class="btn" href="/blog/">Ver todas as publicações</a></div>
+  </div>
+</section>
+'''
+for f in ('index.html', 'previa-inicio.html'):
+    fp = os.path.join(REPO, f)
+    if not os.path.exists(fp): continue
+    t = open(fp, encoding='utf-8').read()
+    m = re.search(r'<!-- blog:inicio -->.*?<!-- blog:fim -->', t, re.S)
+    if not m: continue
+    t = t[:m.start()] + '<!-- blog:inicio -->' + ini + '<!-- blog:fim -->' + t[m.end():]
+    if '/assets/blog.css' not in t:
+        t = t.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=2">')
+    open(os.path.join(OUT, f), 'w', encoding='utf-8').write(t)
 
 # sitemap
 sm = os.path.join(OUT, 'sitemap.xml')

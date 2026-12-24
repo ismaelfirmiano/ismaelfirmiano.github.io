@@ -4,12 +4,12 @@
   var form = document.getElementById('ord-form');
   if (!form) return;
   var t0 = Date.now();
-  var ASS = {pay1: '1ª mensalidade para começar a versão final.', pay2: 'As outras mensalidades, uma por mês, com fidelidade de 12 meses.'};
+  var ASS = {pay1: 'Entrada, no valor de uma mensalidade, para começar a versão final.', pay2: 'Mais 11 mensalidades, uma por mês, com fidelidade de 12 meses.'};
   var VISTA = {pay1: '50% para começar a versão final.', pay2: 'Os outros 50% na entrega.'};
   var PLANS = {
-    'landing-assinatura':   {nome: 'Landing page por assinatura', preco: 'R$ 119/mês', nota: 'Sem entrada, com hospedagem, domínio e alterações inclusos. Fidelidade de 12 meses. Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 149 por mês.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: ASS},
+    'landing-assinatura':   {nome: 'Landing page por assinatura', preco: 'R$ 119/mês', nota: 'Entrada de R$ 119 e mais 11 mensalidades de R$ 119, com hospedagem, domínio e alterações inclusos. Fidelidade de 12 meses. Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 149 por mês.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: ASS},
     'landing':              {nome: 'Landing page à vista', preco: 'R$ 790', nota: 'Pagamento único do site, sem fidelidade. Hospedagem grátis com a Firmiano, sem prazo. Registro e 1º ano do domínio inclusos; depois, a renovação anual fica por sua conta, cerca de R$ 40 por ano. Alterações a R$ 50 cada, ou manutenção opcional por R$ 59 por mês. Valor para pedidos até 31/01/2027; depois, R$ 1.190.', ex: 'Pronto em até 1 dia útil.', inicio: 1, pg: VISTA},
-    'wordpress-assinatura': {nome: 'Site WordPress por assinatura', preco: 'R$ 249/mês', nota: 'Sem entrada, com hospedagem, domínio e alterações inclusos. Fidelidade de 12 meses. Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 299 por mês.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: ASS},
+    'wordpress-assinatura': {nome: 'Site WordPress por assinatura', preco: 'R$ 249/mês', nota: 'Entrada de R$ 249 e mais 11 mensalidades de R$ 249, com hospedagem, domínio e alterações inclusos. Fidelidade de 12 meses. Valor para pedidos até 31/01/2027, fixo por 12 meses. Depois, R$ 299 por mês.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: ASS},
     'wordpress':            {nome: 'Site WordPress à vista', preco: 'R$ 1.890', nota: 'Pagamento único do site, sem fidelidade. Hospedagem com a Firmiano por R$ 49 por mês, com SSL, backups e atualizações; alterações a R$ 50 cada. Domínio incluso no 1º ano; depois, cerca de R$ 40 por ano. Valor para pedidos até 31/01/2027; depois, R$ 2.490.', ex: 'Um exemplo de várias páginas, pronto em até 2 dias úteis.', inicio: 2, pg: VISTA}
   };
   /* Endereços antigos dos planos com e-mails */

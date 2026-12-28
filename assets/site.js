@@ -20,30 +20,6 @@
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); burger.focus(); } });
   }
 
-  /* Hero: as linhas sobem depois que a fonte carrega */
-  var hero = document.querySelector('.wl');
-  function play(){ if (hero) hero.classList.add('ready'); }
-  if (hero) {
-    if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(function(r){ setTimeout(r, 900); })]).then(function(){ requestAnimationFrame(play); });
-    else play();
-  }
-
-  /* Hero: palavra da manchete que troca */
-  var word = document.querySelector('.wl-word');
-  if (word && !reduce && !window.gsap) {  /* com GSAP, a troca letra a letra fica em home.js */
-    var words = word.getAttribute('data-words').split('|'), wi = 0;
-    setInterval(function(){
-      word.classList.add('out');
-      setTimeout(function(){
-        wi = (wi + 1) % words.length;
-        word.textContent = words[wi];
-        word.classList.remove('out'); word.classList.add('in');
-        void word.offsetWidth;
-        word.classList.remove('in');
-      }, 350);
-    }, 2600);
-  }
-
   /* Faixas verdes: rede de pontos; perto do mouse (ou do dedo) as linhas ficam amarelas */
   document.querySelectorAll('.wl, .page-hero, .cta, .trilha').forEach(function(box){
     var net = document.createElement('canvas');
@@ -94,53 +70,9 @@
     if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ vis = es[0].isIntersecting; if (vis && !reduce) redraw(); }).observe(box);
   });
 
-  /* Trilha: a linha amarela liga os pontos conforme a página rola ou o mouse passa */
-  var trilha = document.querySelector('.nos');
-  if (trilha) {
-    var itens = trilha.querySelectorAll('li'), rolagem = 0, apontado = null;
-    var pinta = function(){
-      var p = apontado !== null ? apontado : rolagem;
-      trilha.style.setProperty('--p', p);
-      itens.forEach(function(li, i){ li.classList.toggle('on', p >= i / (itens.length - 1) - .001); });
-    };
-    var mede = function(){
-      var r = trilha.getBoundingClientRect();
-      rolagem = reduce ? 1 : Math.max(0, Math.min(1, (window.innerHeight * .95 - r.top) / (window.innerHeight * .45)));
-      pinta();
-    };
-    itens.forEach(function(li, i){
-      ['pointerenter', 'focus'].forEach(function(ev){ li.addEventListener(ev, function(){ apontado = i / (itens.length - 1); pinta(); }); });
-      ['pointerleave', 'blur'].forEach(function(ev){ li.addEventListener(ev, function(){ apontado = null; pinta(); }); });
-    });
-    window.addEventListener('scroll', mede, {passive: true}); window.addEventListener('resize', mede);
-    trilha.classList.add('viva'); mede();
-  }
-
-  /* Números que contam ao aparecer */
-  if ('IntersectionObserver' in window && !reduce) {
-    var co = new IntersectionObserver(function(es){ es.forEach(function(e){
-      if (!e.isIntersecting) return; co.unobserve(e.target);
-      var el = e.target, end = +el.getAttribute('data-count'), start = end > 1000 ? end - 30 : 0, t = null;
-      requestAnimationFrame(function step(now){ t = t || now; var k = Math.min(1, (now - t) / 1200); el.textContent = Math.round(start + (end - start) * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); });
-    }); }, {threshold: .6});
-    document.querySelectorAll('[data-count]').forEach(function(el){ co.observe(el); });
-  }
-
   /* Pergunta apontada pelo endereço já abre */
   function openHash(){ var t = location.hash && document.getElementById(location.hash.slice(1)); if (t && t.tagName === 'DETAILS') t.open = true; }
   openHash(); window.addEventListener('hashchange', openHash);
-
-  /* Entradas: cada parte de uma seção entra uma vez, em sequência */
-  var rev = document.querySelectorAll('[data-reveal]');
-  rev.forEach(function(el){
-    if (el.style.getPropertyValue('--d')) return;
-    var sib = Array.prototype.filter.call(el.parentNode.children, function(c){ return c.hasAttribute('data-reveal'); });
-    var i = sib.indexOf(el); if (i > 0) el.style.setProperty('--d', Math.min(i * 0.07, 0.42).toFixed(2) + 's');
-  });
-  if ('IntersectionObserver' in window && !reduce) {
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -6% 0px', threshold:.08});
-    rev.forEach(function(el){ io.observe(el); });
-  } else rev.forEach(function(el){ el.classList.add('in'); });
 
   /* Pedido vindo de um botão: já chega escrito no formulário */
   var pedido = new URLSearchParams(location.search).get('pedido'), campo = document.getElementById('c-msg');
@@ -242,7 +174,7 @@
     return a;
   }
   function row(domain,st,freeLabel,i){
-    var li=el('li'); li.style.animationDelay=(i||0)*0.05+'s'; li.appendChild(el('span','n',domain));
+    var li=el('li'); li.appendChild(el('span','n',domain));
     var r=el('span','r'); r.appendChild(pill(st,freeLabel)); if(st==='free') r.appendChild(want(domain));
     li.appendChild(r); return li;
   }

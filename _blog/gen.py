@@ -22,7 +22,7 @@ footer = tpl[tpl.index('<footer class="foot">'):tpl.index('</body>')]
 if 'href="/blog/">Blog</a></li>' not in footer:
     footer = footer.replace('<li><a href="/portfolio/">Portfólio</a></li>', '<li><a href="/portfolio/">Portfólio</a></li>\n        <li><a href="/blog/">Blog</a></li>', 1)
 header = header.replace('<a href="/blog/">Blog</a>', '<a href="/blog/" aria-current="page">Blog</a>')
-head_common = head_common.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=5">')
+head_common = head_common.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=6">')
 
 def parse():
     arts = []
@@ -137,7 +137,7 @@ def page(title, desc, url, ld, main, ogtype='website', og=None):
 {main}
 </main>
 
-{footer}<script src="/assets/blog.js?v=2" defer></script>
+{footer}<script src="/assets/blog.js?v=3" defer></script>
 </body>
 </html>
 '''
@@ -246,6 +246,7 @@ secs = f'''
     <nav class="blog-tags" id="blog-tags" aria-label="Filtrar por tag"><span>Filtrar por tag:</span> <a href="/blog/" data-tag="">Todas</a>{''.join(f' <a href="/blog/?tag={tslug(t)}" data-tag="{tslug(t)}">{html.escape(t)}</a>' for t in TAGS)}</nav>
     <p class="busca-res" id="busca-res" role="status"></p>
     <ul class="post-list" id="post-list">{cards}</ul>
+    <nav class="paginacao" id="paginacao" aria-label="Páginas do blog" hidden></nav>
   </div>
 </section>
 '''
@@ -295,7 +296,7 @@ for f in ('index.html', 'previa-inicio.html'):
     if not m: continue
     t = t[:m.start()] + '<!-- blog:inicio -->' + ini + '<!-- blog:fim -->' + t[m.end():]
     if '/assets/blog.css' not in t:
-        t = t.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=5">')
+        t = t.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=6">')
     open(os.path.join(OUT, f), 'w', encoding='utf-8').write(t)
 
 # sitemap

@@ -1,0 +1,48 @@
+/* Blog: busca nas publicações e envio de comentário para análise (FormSubmit). */
+(function(){
+  /* Busca: na lista do blog, filtra os cards pelo ?q= */
+  var lista = document.getElementById('post-list'), inp = document.getElementById('busca'), res = document.getElementById('busca-res');
+  function norm(t){ return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function filtra(q){
+    if (!lista) return;
+    var termos = norm(q).split(/\s+/).filter(Boolean), n = 0, itens = lista.children;
+    for (var i = 0; i < itens.length; i++) {
+      var t = norm(itens[i].textContent), ok = termos.every(function(w){ return t.indexOf(w) > -1; });
+      itens[i].hidden = !ok; if (ok) n++;
+    }
+    if (res) res.textContent = termos.length ? (n ? n + (n === 1 ? ' publicação encontrada.' : ' publicações encontradas.') : 'Nenhuma publicação encontrada. Tente outra palavra.') : '';
+  }
+  if (lista && inp) {
+    var q = new URLSearchParams(location.search).get('q') || '';
+    inp.value = q; filtra(q);
+    inp.addEventListener('input', function(){ filtra(inp.value); });
+    inp.form.addEventListener('submit', function(e){ e.preventDefault(); filtra(inp.value); history.replaceState(null, '', inp.value ? '?q=' + encodeURIComponent(inp.value) : location.pathname); });
+  }
+
+  /* Comentários: chegam por e-mail para aprovação */
+  var f = document.getElementById('com-form');
+  if (!f) return;
+  var st = document.getElementById('com-status'), btn = document.getElementById('com-btn'), t0 = Date.now();
+  function status(tipo, txt){ st.className = 'form-status ' + tipo; st.textContent = txt; }
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var fn = document.getElementById('com-nome'), fe = document.getElementById('com-email'), fm = document.getElementById('com-msg');
+    var n = fn.value.trim(), em = fe.value.trim(), m = fm.value.trim(), bad = null;
+    [fn, fe, fm].forEach(function(x){ x.removeAttribute('aria-invalid'); });
+    if (!n) bad = [fn, 'Escreva o seu nome.'];
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) bad = [fe, 'Escreva um e-mail válido.'];
+    else if (m.length < 3) bad = [fm, 'Escreva o seu comentário.'];
+    if (bad) { bad[0].setAttribute('aria-invalid', 'true'); bad[0].focus(); status('err', bad[1]); return; }
+    var ok = 'Recebemos o seu comentário. Ele está em análise e será publicado em até um dia útil.';
+    if (document.getElementById('com-site').value || Date.now() - t0 < 4000) { status('ok', ok); f.reset(); return; }
+    btn.disabled = true; btn.textContent = 'Enviando…'; status('', '');
+    fetch('https://formsubmit.co/ajax/contato@firmiano.com.br', {
+      method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify({publicacao: f.getAttribute('data-post'), endereco: location.href.split('#')[0], nome: n, email: em, comentario: m,
+        _subject: 'Comentário para aprovar no blog: ' + n, _replyto: em, _template: 'table', _captcha: 'false'})
+    }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return r.ok && String(j.success) === 'true'; }); })
+      .then(function(enviado){ if (enviado) { status('ok', ok); f.reset(); } else status('err', 'O comentário não foi enviado. Tente de novo em alguns minutos.'); })
+      .catch(function(){ status('err', 'O comentário não foi enviado porque a conexão falhou. Tente de novo.'); })
+      .finally(function(){ btn.disabled = false; btn.textContent = 'Publicar'; });
+  });
+})();

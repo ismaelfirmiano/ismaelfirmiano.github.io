@@ -98,3 +98,5 @@
 .rel-card:hover .rel-t{text-decoration-color:currentColor;}
 .rel-card .rel-d{font-size:.8125rem; opacity:.65;}
 @media(prefers-reduced-motion:reduce){.rel-card img{transition:none;}}
+.hero .post-tags + .post-meta{margin-top:6px;}
+@media(min-width:760px){ .rel-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }

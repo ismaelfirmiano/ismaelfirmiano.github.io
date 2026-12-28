@@ -72,6 +72,19 @@ p{margin:0;} ul,ol{margin:0; padding:0; list-style:none;}
 .hero.wl{min-height:min(100svh,920px); display:flex; align-items:flex-end;}
 .hero.wl .wrap{gap:32px;}
 .net{position:absolute; inset:0; width:100%; height:100%; pointer-events:none;}
+/* Topo das páginas internas: todos com a mesma altura do topo de Domínio (título de 1 linha e texto de 2 linhas no computador; 2 e 3 no celular), conteúdo centralizado */
+.page-hero{--ph:calc(clamp(150px,16vw,210px) + clamp(88px,9vw,140px) + var(--t-h1) * 1.06 + 28px + var(--t-l) * 2.9); display:flex; align-items:center; min-height:var(--ph); padding:calc(84px + 24px) 0 32px;}
+.page-hero > .wrap{width:100%;}
+.page-hero h1{max-width:none; font-size:clamp(2.5rem,1.3rem + 3.4vw,4.5rem);}
+.page-hero .lead{max-width:64ch;}
+@media(max-width:960px){ .page-hero{padding:calc(68px + 20px) 0 28px;} }
+@media(max-width:760px){
+  .page-hero{--ph:calc(238px + var(--t-h1) * 2.12 + 28px + var(--t-l) * 4.35);}
+  .page-hero .wrap{gap:20px;}
+  .page-hero .lead{font-size:var(--t-b);}
+  .page-hero .btns{flex-wrap:nowrap; width:100%;}
+  .page-hero .btns .btn{flex:1 1 0; min-width:0; padding:0 12px;}
+}
 
 /* Seções: uma branca, uma verde, todas com o mesmo espaço em cima e embaixo; títulos centralizados */
 .s{padding:var(--sec) 0;}

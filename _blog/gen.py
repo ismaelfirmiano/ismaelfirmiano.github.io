@@ -22,7 +22,7 @@ footer = tpl[tpl.index('<footer class="foot">'):tpl.index('</body>')]
 if 'href="/blog/">Blog</a></li>' not in footer:
     footer = footer.replace('<li><a href="/portfolio/">Portfólio</a></li>', '<li><a href="/portfolio/">Portfólio</a></li>\n        <li><a href="/blog/">Blog</a></li>', 1)
 header = header.replace('<a href="/blog/">Blog</a>', '<a href="/blog/" aria-current="page">Blog</a>')
-head_common = head_common.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=2">')
+head_common = head_common.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=3">')
 
 def parse():
     arts = []
@@ -72,7 +72,15 @@ MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto',
 def data_br(d):
     y, m, dd = d.split('-'); return '%d de %s de %s' % (int(dd), MESES[int(m)-1], y)
 
-def page(title, desc, url, ld, main, ogtype='website'):
+CRED={}
+for l in open(os.path.join(SRC,'creditos.txt'),encoding='utf-8'):
+    if '|' in l and not l.startswith('#'):
+        k,v=l.split('|',1); CRED[k.strip()]=v.strip()
+def img(slug, small=False):
+    f='/img/blog/%s%s.webp' % (slug, '-p' if small else '')
+    return f if os.path.exists(os.path.join(REPO, f[1:])) else ''
+
+def page(title, desc, url, ld, main, ogtype='website', og=None):
     e = lambda s: html.escape(s, quote=True)
     return f'''<!DOCTYPE html>
 <html lang="pt-BR">
@@ -93,7 +101,7 @@ def page(title, desc, url, ld, main, ogtype='website'):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/firmiano-identidade/firmiano-icone-quadrado.png">
+<meta property="og:image" content="{BASE}{og or '/firmiano-identidade/firmiano-icone-quadrado.png'}">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
@@ -133,10 +141,12 @@ for a in arts:
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": a['title'], "description": a['desc'], "datePublished": "", "dateModified": "",
          "inLanguage": "pt-BR", "mainEntityOfPage": url, "author": org, "publisher": org,
-         "image": BASE + "/firmiano-identidade/firmiano-icone-quadrado.png"},
+         "image": BASE + (img(a['slug']) or "/firmiano-identidade/firmiano-icone-quadrado.png")},
         crumbs([("Início", BASE + "/"), ("Blog", BASE + "/blog/"), (plain_h1, url)])]}
     DATE = a['date']
     ld['@graph'][0]['datePublished'] = ld['@graph'][0]['dateModified'] = DATE
+    im = img(a['slug'])
+    fig = (f'<figure class="post-img"><img src="{im}" alt="" width="1200" height="675" fetchpriority="high">' + (f'<figcaption>{CRED[a["slug"]]}</figcaption>' if a['slug'] in CRED else '') + '</figure>') if im else ''
     main = f'''<section class="hero page-hero" id="hero">
   <div class="wrap">
     <h1>{a['h1']}</h1>
@@ -147,6 +157,7 @@ for a in arts:
 
 <section class="s">
   <div class="wrap">
+    {fig}
     <article class="post">
 {body}
     </article>
@@ -165,10 +176,10 @@ for a in arts:
   </div>
 </section>'''
     open(os.path.join(OUT, 'blog', a['slug'] + '.html'), 'w', encoding='utf-8').write(
-        page(a['title'] + ' | Firmiano', a['desc'], url, ld, main, 'article'))
+        page(a['title'] + ' | Firmiano', a['desc'], url, ld, main, 'article', img(a['slug']) or None))
 
 # índice
-cards = ''.join(f'''<li><a class="post-card" href="/blog/{a['slug']}"><h3>{html.escape(a['title'])}</h3><p>{html.escape(a['lead'])}</p><p class="post-meta">{data_br(a['date'])}</p></a></li>''' for a in arts)
+cards = ''.join(f'''<li><a class="post-card" href="/blog/{a['slug']}">{('<img class="post-thumb" src="'+img(a['slug'],True)+'" alt="" width="600" height="338" loading="lazy">') if img(a['slug'],True) else ''}<h3>{html.escape(a['title'])}</h3><p>{html.escape(a['lead'])}</p><p class="post-meta">{data_br(a['date'])}</p></a></li>''' for a in arts)
 secs = f'''
 <section class="s">
   <div class="wrap">
@@ -202,7 +213,7 @@ open(os.path.join(OUT, 'blog', 'index.html'), 'w', encoding='utf-8').write(
 
 # página inicial: últimas publicações (entre os marcadores)
 def card(a):
-    return f'''<li><a class="post-card" href="/blog/{a['slug']}"><h3>{html.escape(a['title'])}</h3><p>{html.escape(a['lead'])}</p><p class="post-meta">{data_br(a['date'])}</p></a></li>'''
+    return f'''<li><a class="post-card" href="/blog/{a['slug']}">{('<img class="post-thumb" src="'+img(a['slug'],True)+'" alt="" width="600" height="338" loading="lazy">') if img(a['slug'],True) else ''}<h3>{html.escape(a['title'])}</h3><p>{html.escape(a['lead'])}</p><p class="post-meta">{data_br(a['date'])}</p></a></li>'''
 ini = ''
 if arts:
     ini = f'''
@@ -222,7 +233,7 @@ for f in ('index.html', 'previa-inicio.html'):
     if not m: continue
     t = t[:m.start()] + '<!-- blog:inicio -->' + ini + '<!-- blog:fim -->' + t[m.end():]
     if '/assets/blog.css' not in t:
-        t = t.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=2">')
+        t = t.replace('<link rel="stylesheet" href="/assets/firmiano.css?v=5">', '<link rel="stylesheet" href="/assets/firmiano.css?v=5">\n<link rel="stylesheet" href="/assets/blog.css?v=3">')
     open(os.path.join(OUT, f), 'w', encoding='utf-8').write(t)
 
 # sitemap

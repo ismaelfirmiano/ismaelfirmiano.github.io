@@ -1,4 +1,17 @@
 # slug  data e hora de publicação (horário de Brasília)
 # O site publica sozinho cada artigo na hora marcada (verificação às 8h e às 18h).
+site-para-nutricionista 2026-11-05T10:00
+dominio-com-br 2026-11-09T11:20
+site-para-pet-shop 2026-11-11T16:05
+site-para-contador 2026-11-17T09:50
+site-para-studio-de-pilates 2026-11-19T15:40
+site-para-clinica-de-estetica 2026-11-23T14:10
+o-que-colocar-no-site-da-empresa 2026-11-26T10:30
+criacao-de-site-em-niteroi 2026-12-01T11:05
+perfil-da-empresa-no-google 2026-12-04T09:20
+site-ou-so-instagram 2026-12-07T10:15
+site-para-dentista 2026-12-09T15:30
+landing-page-ou-site-wordpress 2026-12-15T09:40
+site-para-advogado 2026-12-17T16:20
 site-para-psicologo 2026-12-24T13:00
 criacao-de-site-em-serra-es 2026-12-24T18:00

@@ -27,3 +27,12 @@
 .post-list.home{display:flex; flex-wrap:wrap; justify-content:center;}
 .post-list.home > li{flex:0 1 380px;}
 .post-more{margin-top:clamp(36px,4vw,52px);}
+.post-img{width:100%; max-width:960px; margin:0 auto clamp(40px,5vw,64px);}
+.post-img img{display:block; width:100%; height:auto; border-radius:var(--r);}
+.post-img figcaption{margin-top:10px; font-size:.8125rem; opacity:.7; text-align:center;}
+.post-img figcaption a{color:inherit; text-decoration:underline; text-underline-offset:3px;}
+.post-card{padding:0 0 28px; overflow:hidden;}
+.post-card > :not(.post-thumb){padding:0 28px;}
+.post-thumb{display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; margin-bottom:6px; transition:transform .5s var(--ease);}
+.post-card:hover .post-thumb{transform:scale(1.03);}
+@media(prefers-reduced-motion:reduce){.post-thumb{transition:none;}.post-card:hover .post-thumb{transform:none;}}

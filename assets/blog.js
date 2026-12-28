@@ -3,20 +3,34 @@
   /* Busca: na lista do blog, filtra os cards pelo ?q= */
   var lista = document.getElementById('post-list'), inp = document.getElementById('busca'), res = document.getElementById('busca-res');
   function norm(t){ return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  var tags = document.getElementById('blog-tags'), tagAtual = '';
   function filtra(q){
     if (!lista) return;
     var termos = norm(q).split(/\s+/).filter(Boolean), n = 0, itens = lista.children;
     for (var i = 0; i < itens.length; i++) {
-      var t = norm(itens[i].textContent), ok = termos.every(function(w){ return t.indexOf(w) > -1; });
+      var t = norm(itens[i].textContent), tg = ' ' + (itens[i].getAttribute('data-tags') || '') + ' ';
+      var ok = termos.every(function(w){ return t.indexOf(w) > -1; }) && (!tagAtual || tg.indexOf(' ' + tagAtual + ' ') > -1);
       itens[i].hidden = !ok; if (ok) n++;
     }
-    if (res) res.textContent = termos.length ? (n ? n + (n === 1 ? ' publicação encontrada.' : ' publicações encontradas.') : 'Nenhuma publicação encontrada. Tente outra palavra.') : '';
+    var nome = '';
+    if (tags) [].forEach.call(tags.querySelectorAll('a'), function(a){
+      var on = a.getAttribute('data-tag') === tagAtual; a.setAttribute('aria-current', on ? 'true' : 'false'); if (on && tagAtual) nome = a.textContent;
+    });
+    if (res) res.textContent = (termos.length || tagAtual) ? (n ? n + (n === 1 ? ' publicação' : ' publicações') + (nome ? ' com a tag ' + nome : '') + '.' : 'Nenhuma publicação encontrada. Tente outra palavra.') : '';
+  }
+  function url(){
+    var p = new URLSearchParams(); if (inp && inp.value) p.set('q', inp.value); if (tagAtual) p.set('tag', tagAtual);
+    var s = p.toString(); history.replaceState(null, '', s ? '?' + s : location.pathname);
   }
   if (lista && inp) {
-    var q = new URLSearchParams(location.search).get('q') || '';
-    inp.value = q; filtra(q);
+    var ps = new URLSearchParams(location.search), q = ps.get('q') || '';
+    tagAtual = ps.get('tag') || ''; inp.value = q; filtra(q);
     inp.addEventListener('input', function(){ filtra(inp.value); });
-    inp.form.addEventListener('submit', function(e){ e.preventDefault(); filtra(inp.value); history.replaceState(null, '', inp.value ? '?q=' + encodeURIComponent(inp.value) : location.pathname); });
+    inp.form.addEventListener('submit', function(e){ e.preventDefault(); filtra(inp.value); url(); });
+    if (tags) tags.addEventListener('click', function(e){
+      var a = e.target.closest('a[data-tag]'); if (!a) return;
+      e.preventDefault(); var t = a.getAttribute('data-tag'); tagAtual = (t === tagAtual) ? '' : t; filtra(inp.value); url();
+    });
   }
 
   /* Comentários: chegam por e-mail para aprovação */

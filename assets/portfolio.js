@@ -12,7 +12,7 @@
     var d = document.createElement('div');
     d.className = a.className;
     d.setAttribute('data-host', a.getAttribute('href'));
-    while (a.firstChild) d.appendChild(a.firstChild);   // move os mesmos elementos (as animações seguem valendo)
+    while (a.firstChild) d.appendChild(a.firstChild);
     a.parentNode.replaceChild(d, a);
     return d;
   }
@@ -60,7 +60,6 @@
     (d.fora || []).forEach(function(h){ if (cards[h] && cards[h].parentNode) semLink(cards[h]); });
     for (var i = novos.length - 1; i >= 0; i--) grid.insertBefore(novos[i], grid.firstChild);   // os mais novos primeiro
     contar();
-    if (novos.length && window.gsap) gsap.from(novos, {opacity: 0, y: 24, duration: .7, ease: 'expo.out', stagger: .06, clearProps: 'transform,opacity'});
   }
   function guardada(){ try { return JSON.parse(localStorage.getItem(CHAVE) || 'null'); } catch (e) { return null; } }
 

@@ -4,6 +4,7 @@ h1: Site para <b>psicólogo</b>
 desc: O que um site de psicólogo precisa ter, o que o Código de Ética do CFP não permite na divulgação e como o paciente costuma chegar até você pela internet.
 lead: O que colocar no seu site, o que o Código de Ética não permite e como o paciente costuma decidir quem procurar.
 rel: site-ou-so-instagram, o-que-colocar-no-site-da-empresa, perfil-da-empresa-no-google
+tags: Psicologia, Saúde, Regras de divulgação, Profissionais liberais
 ---
 Quem procura terapia raramente digita o seu nome no Google. A pessoa digita "psicólogo perto de mim", "psicóloga para ansiedade em Vitória" ou "terapia online para adolescente". Depois abre três ou quatro resultados, lê com calma e escolhe quem passou mais segurança. O site é onde essa escolha acontece.
 
@@ -62,6 +63,7 @@ h1: Criação de site em <b>Serra, ES</b>
 desc: Como funciona a criação de site para pequenos negócios e profissionais em Serra, ES, de Laranjeiras a Jacaraípe: o que considerar, prazos e como aparecer nas buscas da região.
 lead: Para negócios e profissionais de Laranjeiras, Jacaraípe, Serra Sede, Carapina e do resto do município.
 rel: perfil-da-empresa-no-google, landing-page-ou-site-wordpress, o-que-colocar-no-site-da-empresa
+tags: Cidades, Espírito Santo, Aparecer no Google, Pequenos negócios
 ---
 Serra é o município mais populoso do Espírito Santo, com mais de 500 mil habitantes no Censo 2022. Tem bairros que funcionam quase como cidades: quem mora em Jacaraípe dificilmente vai a Laranjeiras para cortar o cabelo, e quem trabalha no Civit almoça e resolve a vida por ali. Para um negócio local, isso muda a forma de aparecer na internet.
 
@@ -104,6 +106,7 @@ h1: Site para <b>advogado</b>
 desc: Como montar o site de um escritório de advocacia dentro das regras do Provimento 205/2021 da OAB: o que pode, o que não pode e o que o cliente procura.
 lead: O que pode ter no site de um escritório, o que a OAB não permite e o que o cliente procura antes de ligar.
 rel: o-que-colocar-no-site-da-empresa, perfil-da-empresa-no-google, landing-page-ou-site-wordpress
+tags: Advocacia, Regras de divulgação, Profissionais liberais
 ---
 Quem precisa de um advogado geralmente está com um problema urgente: uma demissão, um inventário, um acidente, uma dívida. A pessoa pesquisa no Google "advogado trabalhista em Niterói" ou "como funciona inventário extrajudicial", e quem aparece com uma explicação clara sai na frente.
 
@@ -165,6 +168,7 @@ h1: Site para <b>dentista</b>
 desc: O que o site de um consultório ou clínica odontológica precisa ter e o que o Conselho Federal de Odontologia permite e proíbe na publicidade.
 lead: O que colocar no site do consultório ou da clínica e os cuidados que o Código de Ética Odontológica pede.
 rel: perfil-da-empresa-no-google, o-que-colocar-no-site-da-empresa, site-para-clinica-de-estetica
+tags: Odontologia, Saúde, Regras de divulgação, Profissionais liberais
 ---
 "Dentista aberto sábado", "implante dentário em Vila Velha", "clareamento em Icaraí". Esse tipo de busca é feito por quem já decidiu que vai a um dentista e só está escolhendo qual. Um site organizado, com as informações certas, faz a diferença justamente nessa hora.
 
@@ -219,6 +223,7 @@ h1: Site para <b>clínica de estética</b>
 desc: Como montar o site de uma clínica de estética ou de uma esteticista autônoma: procedimentos, fotos, agendamento e os cuidados com promessas de resultado.
 lead: Procedimentos, fotos, agendamento e os cuidados com promessa de resultado no site de uma clínica ou de uma esteticista autônoma.
 rel: site-ou-so-instagram, site-para-dentista, o-que-colocar-no-site-da-empresa
+tags: Estética, Beleza, Pequenos negócios
 ---
 Na estética, quase toda cliente conhece o trabalho pelo Instagram. Mas, antes de marcar um procedimento que custa caro ou mexe com o rosto, muita gente pesquisa no Google para ver se o lugar existe de verdade, onde fica e o que outras pessoas dizem. É aí que o site entra.
 
@@ -267,6 +272,7 @@ h1: Site para <b>escritório de contabilidade</b>
 desc: O que o site de um contador ou escritório de contabilidade precisa ter para ser achado por quem vai abrir empresa, virar MEI ou trocar de contador.
 lead: O que colocar no site para ser encontrado por quem vai abrir empresa, sair do MEI ou trocar de contador.
 rel: o-que-colocar-no-site-da-empresa, perfil-da-empresa-no-google, dominio-com-br
+tags: Contabilidade, Profissionais liberais
 ---
 O cliente de contabilidade tem momentos bem definidos: quando vai abrir a empresa, quando estoura o limite do MEI, quando recebe uma multa ou quando está insatisfeito com o contador atual. Nesses momentos, ele pesquisa. "Contador para MEI em Vitória", "abrir empresa em Niterói", "quanto custa um contador para empresa do Simples".
 
@@ -315,6 +321,7 @@ h1: Site para <b>studio de pilates</b>
 desc: O que o site de um studio de pilates precisa ter: modalidades, horários, aula experimental, equipe e localização, com exemplos do que funciona.
 lead: Modalidades, horários, aula experimental e localização: o que faz o aluno novo escolher o seu studio.
 rel: perfil-da-empresa-no-google, site-ou-so-instagram, o-que-colocar-no-site-da-empresa
+tags: Pilates, Saúde, Pequenos negócios
 ---
 Pilates é uma escolha de bairro. Quase ninguém atravessa a cidade três vezes por semana para fazer aula. Por isso, quem procura um studio pesquisa "pilates em Jardim Camburi", "pilates perto de mim" ou "pilates para dor nas costas em Niterói", e escolhe entre os que aparecem por perto.
 
@@ -365,6 +372,7 @@ h1: Site para <b>pet shop</b>
 desc: O que o site de um pet shop, banho e tosa ou clínica veterinária precisa ter: serviços, agendamento, táxi dog, área de entrega e horários.
 lead: Serviços, agendamento, táxi dog, entrega e horários: o que o tutor procura antes de escolher onde levar o pet.
 rel: perfil-da-empresa-no-google, o-que-colocar-no-site-da-empresa, site-ou-so-instagram
+tags: Pet shop, Pequenos negócios
 ---
 O tutor de pet é fiel quando confia. Mas, na primeira vez, ele pesquisa bastante: "banho e tosa em Laranjeiras", "pet shop que busca em casa", "veterinário 24 horas em São Gonçalo". O site ajuda a ganhar essa primeira visita.
 
@@ -415,6 +423,7 @@ h1: Site para <b>nutricionista</b>
 desc: O que o site de um nutricionista precisa ter para atrair pacientes: áreas de atuação, consulta online, primeira consulta e os cuidados com antes e depois.
 lead: Áreas de atuação, consulta presencial e online, primeira consulta e o que evitar para não esbarrar no código de ética.
 rel: site-para-psicologo, site-ou-so-instagram, o-que-colocar-no-site-da-empresa
+tags: Nutrição, Saúde, Regras de divulgação, Profissionais liberais
 ---
 Nutrição é uma das áreas em que o paciente mais pesquisa antes de escolher. A pessoa quer alguém que entenda a situação dela: diabetes, gestação, alergia alimentar, esporte, criança que não come. A busca é específica, e o site precisa mostrar que você atende aquilo.
 
@@ -473,6 +482,7 @@ h1: Criação de site em <b>Niterói</b>
 desc: Criação de site para pequenos negócios e profissionais em Niterói, de Icaraí à Região Oceânica: o que considerar, como o cliente da cidade pesquisa e como funciona o atendimento.
 lead: Para negócios e profissionais de Icaraí, Centro, Santa Rosa, São Francisco, Região Oceânica e do resto da cidade.
 rel: perfil-da-empresa-no-google, landing-page-ou-site-wordpress, site-para-advogado
+tags: Cidades, Rio de Janeiro, Aparecer no Google, Pequenos negócios
 ---
 Niterói tem uma concentração grande de consultórios, escritórios e pequenos comércios em poucos bairros. Só em Icaraí e Santa Rosa, a quantidade de psicólogos, dentistas e fisioterapeutas é enorme. Para quem atende ali, aparecer bem na internet é uma forma de ser lembrado no meio de tanta gente fazendo a mesma coisa.
 
@@ -507,6 +517,7 @@ h1: Landing page ou <b>site WordPress?</b>
 desc: A diferença entre landing page e site WordPress, com exemplos de quando cada um faz sentido para pequenos negócios e profissionais autônomos.
 lead: A diferença na prática, com exemplos de quando cada um faz sentido.
 rel: o-que-colocar-no-site-da-empresa, site-ou-so-instagram, dominio-com-br
+tags: Primeiro site, Landing page, WordPress
 ---
 Essa é a pergunta que mais ouvimos de quem vai fazer o primeiro site. A resposta curta: depende de quantas coisas você precisa mostrar e de quem vai mexer no site depois.
 
@@ -556,6 +567,7 @@ h1: Preciso de site se já tenho <b>Instagram?</b>
 desc: Por que um negócio que já tem Instagram ainda se beneficia de um site, o que cada um faz melhor e como usar os dois juntos.
 lead: O que o Instagram faz bem, o que ele não faz e como os dois funcionam juntos.
 rel: landing-page-ou-site-wordpress, perfil-da-empresa-no-google, o-que-colocar-no-site-da-empresa
+tags: Primeiro site, Instagram, Aparecer no Google
 ---
 Muitos negócios pequenos funcionam só com Instagram e WhatsApp, e funcionam bem. A pergunta faz sentido. Mas existem coisas que o Instagram não faz, e é aí que o site entra.
 
@@ -601,6 +613,7 @@ h1: O que colocar no <b>site da empresa</b>
 desc: Lista prática do que um site de pequeno negócio precisa ter, seção por seção, com o que costuma faltar e o que pode ficar de fora.
 lead: Uma lista para conferir seção por seção, com o que costuma faltar e o que pode ficar de fora.
 rel: landing-page-ou-site-wordpress, dominio-com-br, perfil-da-empresa-no-google
+tags: Primeiro site, Conteúdo do site
 ---
 Antes de pensar em cores e fonte, vale organizar o conteúdo. Um site bonito sem as informações certas não converte. Esta é a lista que usamos quando começamos um site novo. Salve para conferir o seu.
 
@@ -666,6 +679,7 @@ h1: Como registrar um domínio <b>.com.br</b>
 desc: Passo a passo para registrar um domínio .com.br no Registro.br, com CPF ou CNPJ, quanto custa por ano e como escolher um bom nome.
 lead: Quem pode registrar, quanto custa, como escolher o nome e por que o domínio deve ficar sempre no seu nome.
 rel: o-que-colocar-no-site-da-empresa, landing-page-ou-site-wordpress, site-ou-so-instagram
+tags: Primeiro site, Domínio
 ---
 O domínio é o endereço do seu site, como firmiano.com.br. É uma das poucas coisas na internet que é realmente sua, e vale entender como funciona antes de contratar qualquer site.
 
@@ -711,6 +725,7 @@ h1: Site e <b>Perfil da Empresa no Google</b>
 desc: Como o Perfil da Empresa no Google (Google Maps) e o site do seu negócio trabalham juntos para quem pesquisa serviços por perto, e o que manter atualizado em cada um.
 lead: O que cada um faz, o que manter atualizado e por que um negócio local precisa dos dois.
 rel: o-que-colocar-no-site-da-empresa, site-ou-so-instagram, criacao-de-site-em-serra-es
+tags: Aparecer no Google, Pequenos negócios
 ---
 Quando alguém pesquisa "dentista perto de mim" ou "pet shop em Vila Velha", o Google costuma mostrar primeiro um mapa com alguns negócios, e só depois os sites. Esse mapa vem do Perfil da Empresa no Google, o antigo Google Meu Negócio. Para quem atende clientes por perto, os dois juntos fazem muita diferença.
 

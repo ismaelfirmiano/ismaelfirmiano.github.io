@@ -102,3 +102,14 @@
 @media(min-width:760px){ .rel-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
 .post-main .post-img{max-width:68ch; margin:0 auto clamp(32px,4vw,48px);}
 @media(min-width:1080px){ .post-main .post-img{margin-left:0;} .post-side{top:96px;} }
+/* Paginação do blog */
+.paginacao{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px; margin-top:clamp(36px,4vw,52px);}
+.paginacao[hidden]{display:none;}
+.pg{min-width:46px; height:46px; padding:0 18px; border:1px solid var(--g); border-radius:10px; background:var(--w); color:var(--g); font:500 var(--t-s)/1 var(--body); cursor:pointer;}
+.pg.num{padding:0;}
+.pg:hover:not(:disabled){background:var(--g); color:var(--w); transform:translateY(-2px);}
+.pg[aria-current="page"]{background:var(--g); color:var(--y);}
+.pg:disabled{opacity:.35; cursor:default;}
+.pg:focus-visible{outline:2px solid var(--g); outline-offset:2px;}
+/* Menos efeito ao passar o mouse nos cards */
+.post-card:hover .post-thumb,.rel-card:hover img{transform:none;}

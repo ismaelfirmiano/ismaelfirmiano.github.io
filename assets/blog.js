@@ -3,33 +3,50 @@
   /* Busca: na lista do blog, filtra os cards pelo ?q= */
   var lista = document.getElementById('post-list'), inp = document.getElementById('busca'), res = document.getElementById('busca-res');
   function norm(t){ return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
-  var tags = document.getElementById('blog-tags'), tagAtual = '';
+  var tags = document.getElementById('blog-tags'), tagAtual = '', pag = document.getElementById('paginacao'), POR = 12, pagina = 1;
+  function paginar(){
+    if (!lista || !pag) return;
+    var vis = [].filter.call(lista.children, function(li){ return !li.hasAttribute('data-fora'); });
+    var tot = Math.max(1, Math.ceil(vis.length / POR)); if (pagina > tot) pagina = tot;
+    vis.forEach(function(li, i){ li.hidden = Math.floor(i / POR) + 1 !== pagina; });
+    if (tot < 2) { pag.hidden = true; pag.innerHTML = ''; return; }
+    var h = '<button type="button" class="pg" data-p="' + (pagina - 1) + '"' + (pagina === 1 ? ' disabled' : '') + '>Página anterior</button>';
+    for (var n = 1; n <= tot; n++) h += '<button type="button" class="pg num" data-p="' + n + '"' + (n === pagina ? ' aria-current="page"' : '') + ' aria-label="Página ' + n + '">' + n + '</button>';
+    h += '<button type="button" class="pg" data-p="' + (pagina + 1) + '"' + (pagina === tot ? ' disabled' : '') + '>Próxima página</button>';
+    pag.innerHTML = h; pag.hidden = false;
+  }
   function filtra(q){
     if (!lista) return;
     var termos = norm(q).split(/\s+/).filter(Boolean), n = 0, itens = lista.children;
     for (var i = 0; i < itens.length; i++) {
       var t = norm(itens[i].textContent), tg = ' ' + (itens[i].getAttribute('data-tags') || '') + ' ';
       var ok = termos.every(function(w){ return t.indexOf(w) > -1; }) && (!tagAtual || tg.indexOf(' ' + tagAtual + ' ') > -1);
-      itens[i].hidden = !ok; if (ok) n++;
+      if (ok) { itens[i].removeAttribute('data-fora'); n++; } else { itens[i].setAttribute('data-fora', ''); itens[i].hidden = true; }
     }
     var nome = '';
     if (tags) [].forEach.call(tags.querySelectorAll('a'), function(a){
       var on = a.getAttribute('data-tag') === tagAtual; a.setAttribute('aria-current', on ? 'true' : 'false'); if (on && tagAtual) nome = a.textContent;
     });
+    paginar();
     if (res) res.textContent = (termos.length || tagAtual) ? (n ? n + (n === 1 ? ' publicação' : ' publicações') + (nome ? ' com a tag ' + nome : '') + '.' : 'Nenhuma publicação encontrada. Tente outra palavra.') : '';
   }
   function url(){
-    var p = new URLSearchParams(); if (inp && inp.value) p.set('q', inp.value); if (tagAtual) p.set('tag', tagAtual);
+    var p = new URLSearchParams(); if (inp && inp.value) p.set('q', inp.value); if (tagAtual) p.set('tag', tagAtual); if (pagina > 1) p.set('pagina', pagina);
     var s = p.toString(); history.replaceState(null, '', s ? '?' + s : location.pathname);
   }
   if (lista && inp) {
     var ps = new URLSearchParams(location.search), q = ps.get('q') || '';
-    tagAtual = ps.get('tag') || ''; inp.value = q; filtra(q);
-    inp.addEventListener('input', function(){ filtra(inp.value); });
-    inp.form.addEventListener('submit', function(e){ e.preventDefault(); filtra(inp.value); url(); });
+    tagAtual = ps.get('tag') || ''; pagina = Math.max(1, parseInt(ps.get('pagina'), 10) || 1); inp.value = q; filtra(q);
+    inp.addEventListener('input', function(){ pagina = 1; filtra(inp.value); });
+    inp.form.addEventListener('submit', function(e){ e.preventDefault(); pagina = 1; filtra(inp.value); url(); });
+    if (pag) pag.addEventListener('click', function(e){
+      var b = e.target.closest('button[data-p]'); if (!b || b.disabled) return;
+      pagina = +b.getAttribute('data-p'); paginar(); url();
+      var topo = lista.getBoundingClientRect().top + window.pageYOffset - 120; window.scrollTo(0, topo);
+    });
     if (tags) tags.addEventListener('click', function(e){
       var a = e.target.closest('a[data-tag]'); if (!a) return;
-      e.preventDefault(); var t = a.getAttribute('data-tag'); tagAtual = (t === tagAtual) ? '' : t; filtra(inp.value); url();
+      e.preventDefault(); var t = a.getAttribute('data-tag'); tagAtual = (t === tagAtual) ? '' : t; pagina = 1; filtra(inp.value); url();
     });
   }
 

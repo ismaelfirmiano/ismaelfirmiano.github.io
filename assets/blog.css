@@ -100,3 +100,5 @@
 @media(prefers-reduced-motion:reduce){.rel-card img{transition:none;}}
 .hero .post-tags + .post-meta{margin-top:6px;}
 @media(min-width:760px){ .rel-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
+.post-main .post-img{max-width:68ch; margin:0 auto clamp(32px,4vw,48px);}
+@media(min-width:1080px){ .post-main .post-img{margin-left:0;} .post-side{top:96px;} }

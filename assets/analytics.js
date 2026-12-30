@@ -27,8 +27,14 @@
     gtag('consent', 'update', { analytics_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied' });
   }
 
+  /* Acesso interno (Ismael e equipe): quem abriu firmiano.com.br/interno uma vez neste navegador
+     fica marcado e o filtro "Internal Traffic" do Analytics deixa de contar essas visitas. */
+  var interno = false;
+  try { interno = localStorage.getItem('firmiano_interno') === '1'; } catch (e) {}
+  if (interno) gtag('set', { traffic_type: 'internal' });
+
   gtag('js', new Date());
-  gtag('config', GA_ID);
+  gtag('config', GA_ID, interno ? { traffic_type: 'internal' } : {});
 
   /* O gtag (≈178 KiB) só carrega depois que a página aparece: na primeira interação
      do visitante ou 3,5 s depois do carregamento, o que vier primeiro.
